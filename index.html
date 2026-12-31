@@ -3,61 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>180 — Project Hailmary · Complete Private &amp; Productivity Suite</title>
+  <title>180 — Liquid Glass Search &amp; Workspace · 180 Digital, Co.</title>
   <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#0b0c10" />
-  <link id="dynamicFaviconSvg" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236d4aff'/%3E%3Cpath d='M13 42a19 19 0 0 1 38 0' fill='none' stroke='%23ffffff' stroke-width='6.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='42' r='5' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#eef2f6" />
+  <link id="dynamicFaviconSvg" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ffffff'/%3E%3Ctext x='32' y='41' font-family='Inter,Arial,sans-serif' font-size='25' font-weight='800' fill='%230ea5e9' text-anchor='middle'%3E180%3C/text%3E%3C/svg%3E" />
   <link id="dynamicFaviconPng" rel="icon" type="image/png" sizes="64x64" href="" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="theme-dark weather-sunny">
+<body class="theme-light">
   <canvas id="weatherCanvas" aria-hidden="true"></canvas>
+  <div id="liquidCursorRing" class="liquid-cursor-ring" aria-hidden="true"><span></span></div>
   <input type="file" id="importVaultInput" accept=".180,.json,application/json" hidden />
 
-  <div class="app-viewport">
-    <!-- Top Flagship Header -->
-    <header class="hub-topbar">
+  <div class="glass-desktop">
+    <!-- Top Bar (Exact Screenshot Layout: Dark ☰ Menu Left · Sign In / Sign Up Right) -->
+    <header class="glass-topbar">
       <div class="topbar-left">
-        <a href="#top" id="brandHomeLink" class="brand-lockup">
-          <span class="brand-icon" aria-hidden="true">
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round">
-              <path d="M2.5 10.5a5.5 5.5 0 0 1 11 0" />
-              <circle cx="8" cy="10.5" r="1.4" fill="#ffffff" stroke="none" />
-            </svg>
-          </span>
-          <span class="brand-name">180</span>
-        </a>
-        <button type="button" id="openCodenamesBtn" class="codename-pill" title="Project Codenames & Roadmap">Project Hailmary</button>
-        <button type="button" id="openSpotlightBtn" class="spotlight-trigger" title="Open Spotlight Search (⌘K)">
-          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-            <circle cx="7" cy="7" r="4.5" />
-            <line x1="10.5" y1="10.5" x2="14" y2="14" />
-          </svg>
+        <button type="button" id="openMenuDrawerBtn" class="dark-menu-pill">☰ Menu</button>
+        <button type="button" id="openSpotlightBtn" class="glass-chip" title="Spotlight Search (⌘K)">
           <span>Spotlight</span>
           <kbd>⌘K</kbd>
         </button>
       </div>
 
       <div class="topbar-right">
-        <span id="locationClockPill" class="status-text">Queens, NY · 9:44 AM</span>
-        <span id="weatherStatusPill" class="weather-pill">--°F</span>
-
-        <button type="button" id="themeToggleBtn" class="icon-btn" title="Toggle Light / Dark Theme" aria-label="Toggle theme">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-            <circle cx="8" cy="8" r="3.2" />
-            <path d="M8 1.5v1.4M8 13.1v1.4M1.5 8h1.4M13.1 8h1.4M3.4 3.4l1 1M11.6 11.6l1 1M12.6 3.4l-1 1M4.4 11.6l-1 1" />
-          </svg>
-        </button>
-
-        <!-- Unified 180 Account Sign-In / Profile Chip -->
-        <button type="button" id="accountChipBtn" class="account-chip-btn" title="180 Account — Local Encrypted Sync">
-          <span class="account-avatar" id="accountAvatarBadge">180</span>
-          <span id="accountChipLabel">Sign In</span>
-        </button>
-
         <div class="launcher-wrap">
-          <button type="button" id="appLauncherBtn" class="icon-btn" title="180 App Launcher" aria-expanded="false">
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor">
+          <button type="button" id="appLauncherBtn" class="glass-chip icon-chip" title="All 16 Apps" aria-expanded="false">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
               <circle cx="3.5" cy="3.5" r="1.3" /><circle cx="8" cy="3.5" r="1.3" /><circle cx="12.5" cy="3.5" r="1.3" />
               <circle cx="3.5" cy="8" r="1.3" /><circle cx="8" cy="8" r="1.3" /><circle cx="12.5" cy="8" r="1.3" />
               <circle cx="3.5" cy="12.5" r="1.3" /><circle cx="8" cy="12.5" r="1.3" /><circle cx="12.5" cy="12.5" r="1.3" />
@@ -65,7 +37,7 @@
           </button>
 
           <div id="appLauncherMenu" class="launcher-popover" hidden>
-            <div class="launcher-label">180 Ecosystem · Project Hailmary</div>
+            <div class="launcher-label">180 Digital Suite · All 16 Apps</div>
             <div class="launcher-grid">
               <button type="button" class="launcher-tile" data-proto="ai"><span class="tile-badge accent">AI</span><span>180 AI</span></button>
               <a href="https://github.io" target="_blank" rel="noopener" class="launcher-tile"><span class="tile-badge">S</span><span>Search</span></a>
@@ -82,201 +54,162 @@
               <button type="button" class="launcher-tile" data-proto="translate"><span class="tile-badge">TR</span><span>Translate</span></button>
               <button type="button" class="launcher-tile" data-proto="vids"><span class="tile-badge">V</span><span>Vids</span></button>
               <button type="button" class="launcher-tile" data-proto="movies"><span class="tile-badge">MV</span><span>Movies</span></button>
-              <button type="button" class="launcher-tile" data-proto="vpn"><span class="tile-badge">VPN</span><span>VPN &amp; Proxy</span></button>
+              <button type="button" class="launcher-tile" data-proto="vpn"><span class="tile-badge">VPN</span><span>VPN</span></button>
             </div>
           </div>
         </div>
+
+        <button type="button" id="accountChipBtn" class="glass-auth-btn">
+          <span id="accountAvatarBadge" hidden>180</span>
+          <span id="accountChipLabel">Sign In</span>
+        </button>
+        <button type="button" id="signUpTopBtn" class="glass-auth-btn">Sign Up</button>
       </div>
     </header>
 
-    <!-- Main Center Stage -->
-    <main class="hub-main">
-      <div class="hero-block">
-        <div id="greetingText" class="greeting-line">Good morning</div>
-        <h1 class="wordmark">180</h1>
-        <p class="wordmark-sub">Project Hailmary · Unified Productivity, Critics &amp; Encryption · 100% Free Forever</p>
+    <!-- Main 3-Column Liquid Glass Stage (Left Clock Widget · Center Hero · Right Note Widget) -->
+    <main class="glass-workspace-grid">
+      <!-- Left Floating Liquid Glass Widget: Clock -->
+      <aside id="widgetClockCard" class="glass-widget-card">
+        <div class="widget-head">
+          <div class="widget-title-group">
+            <span class="widget-icon-blue">🕒</span>
+            <span>Clock</span>
+          </div>
+          <button type="button" class="widget-close-btn" data-close-widget="widgetClockCard" title="Close Widget">&times;</button>
+        </div>
+        <div id="bigWidgetClockTime" class="widget-big-time">10:30:00 AM</div>
+        <div id="bigWidgetClockDate" class="widget-date-sub">Thursday, December 31</div>
+        <div class="widget-foot-row">
+          <span id="greetingText" class="widget-greet-blue">Good morning</span>
+          <button type="button" id="toggleHourFormatBtn" class="widget-format-pill">12-hour</button>
+        </div>
+      </aside>
 
-        <form class="search-form" id="hubSearchForm">
-          <div class="search-bar">
-            <svg class="search-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-              <circle cx="7" cy="7" r="4.8" />
-              <line x1="10.8" y1="10.8" x2="14.2" y2="14.2" />
-            </svg>
-            <input type="text" id="hubSearchInput" placeholder="Search 180, images, calculus, Pokémon, or ask 180 AI..." autocomplete="off" autofocus />
-            <div class="search-actions">
-              <button type="submit" class="btn-primary">Search</button>
-              <button type="button" id="askAiDirectBtn" class="btn-secondary">Ask 180 AI</button>
-            </div>
+      <!-- Center Liquid Glass Brand Tile + Search Bar + Music Pill -->
+      <section class="glass-center-column">
+        <!-- Mini Time Pill Above Logo -->
+        <div class="mini-time-row">
+          <span id="locationClockPill" class="mini-glass-pill">10:30 AM</span>
+        </div>
+
+        <!-- Single Cursor-Responsive Liquid Glass 180 Brand Tile -->
+        <a href="#top" id="brandHomeLink" class="liquid-brand-tile" title="180 Home">
+          <div class="liquid-specular"></div>
+          <span class="liquid-brand-text">180</span>
+        </a>
+
+        <!-- Compact Weather Pill Directly Below Brand Tile -->
+        <div class="mini-weather-row">
+          <span id="weatherStatusPill" class="mini-glass-pill">--°F</span>
+        </div>
+
+        <!-- Frosted Pill Search Bar with Solid Blue Search Button -->
+        <form id="hubSearchForm" class="glass-search-form">
+          <div class="glass-search-bar">
+            <input type="text" id="hubSearchInput" placeholder="Search with 180 or ask 180 AI..." autocomplete="off" autofocus />
+            <button type="button" id="askAiDirectBtn" class="search-ai-icon-btn" title="Ask 180 AI">AI</button>
+            <button type="submit" class="glass-search-submit">Search</button>
           </div>
         </form>
-      </div>
 
-      <!-- Google-Style Combined Search + AI Overview + Images -->
-      <section id="combinedResultsSection" class="results-stage" hidden></section>
-
-      <!-- Flagship 16-App Directory -->
-      <section id="appsDirectorySection" class="apps-directory" aria-label="180 Ecosystem">
-        <div class="directory-header">
-          <span>180 Flagship Suite · Project Hailmary</span>
-          <span id="syncStatusBanner">Guest Session · Sign in to sync &amp; save locally</span>
-        </div>
-
-        <div class="apps-grid">
-          <button type="button" class="app-row is-live" data-proto="ai">
-            <span class="row-icon accent">AI</span>
-            <div class="row-info">
-              <div class="row-title">180 AI <span class="pill-live">Project Helix</span></div>
-              <div class="row-desc">Symbolic calculus, discrete math, PokéAPI &amp; search grounding</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <a href="https://github.io" target="_blank" rel="noopener" class="app-row is-live">
-            <span class="row-icon">S</span>
-            <div class="row-info">
-              <div class="row-title">180 Search <span class="pill-live">Live</span></div>
-              <div class="row-desc">Private web, image &amp; knowledge discovery</div>
-            </div>
-            <span class="row-arrow">&rarr;</span>
-          </a>
-
-          <a href="https://github.io" target="_blank" rel="noopener" class="app-row is-live">
-            <span class="row-icon">B</span>
-            <div class="row-info">
-              <div class="row-title">180 Browser <span class="pill-live">Live</span></div>
-              <div class="row-desc">Minimalist, tracker-free browsing engine</div>
-            </div>
-            <span class="row-arrow">&rarr;</span>
-          </a>
-
-          <button type="button" class="app-row" data-proto="critics">
-            <span class="row-icon">CR</span>
-            <div class="row-info">
-              <div class="row-title">180 Critics <span class="pill-proto">Metascore + User</span></div>
-              <div class="row-desc">Games, Movies, TV &amp; Software with Universal Acclaim &amp; live ratings</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="mail">
-            <span class="row-icon">M</span>
-            <div class="row-info">
-              <div class="row-title">180 Mail <span class="pill-proto">Proton E2EE</span></div>
-              <div class="row-desc">Folders, PGP/AES-256 encryption, star/archive &amp; AI reply drafter</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="drive">
-            <span class="row-icon">DR</span>
-            <div class="row-info">
-              <div class="row-title">180 Drive <span class="pill-proto">Proton Vault</span></div>
-              <div class="row-desc">Zero-knowledge file storage, live preview, upload &amp; export</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="docs">
-            <span class="row-icon">D</span>
-            <div class="row-info">
-              <div class="row-title">180 Docs <span class="pill-proto">Word / Docs</span></div>
-              <div class="row-desc">Rich formatting ribbon, Find &amp; Replace, Send to Mail &amp; PDF export</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="sheets">
-            <span class="row-icon">SH</span>
-            <div class="row-info">
-              <div class="row-title">180 Sheets <span class="pill-proto">Excel / Sheets</span></div>
-              <div class="row-desc">Formula bar, =SUM / =AVG / =MIN / =MAX / =COUNT &amp; Save to Drive</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="slides">
-            <span class="row-icon">SL</span>
-            <div class="row-info">
-              <div class="row-title">180 Slides <span class="pill-proto">Keynote / Slides</span></div>
-              <div class="row-desc">Slide filmstrip, theme switcher, speaker notes &amp; Fullscreen Present mode</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="calendar">
-            <span class="row-icon">CAL</span>
-            <div class="row-info">
-              <div class="row-title">180 Calendar <span class="pill-proto">E2EE Schedule</span></div>
-              <div class="row-desc">Monthly grid view, event tags &amp; encrypted local reminders</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="pass">
-            <span class="row-icon">KEY</span>
-            <div class="row-info">
-              <div class="row-title">180 Pass <span class="pill-proto">Proton Pass</span></div>
-              <div class="row-desc">Entropy password generator, live 2FA TOTP codes &amp; local vault</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="maps">
-            <span class="row-icon">MAP</span>
-            <div class="row-info">
-              <div class="row-title">180 Maps <span class="pill-proto">OpenStreetMap</span></div>
-              <div class="row-desc">Interactive global geocoding, coordinates &amp; zero-tracking routing</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="translate">
-            <span class="row-icon">TR</span>
-            <div class="row-info">
-              <div class="row-title">180 Translate <span class="pill-proto">Neural</span></div>
-              <div class="row-desc">Instant multi-language translation with language swap &amp; copy</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="vids">
-            <span class="row-icon">V</span>
-            <div class="row-info">
-              <div class="row-title">180 Vids <span class="pill-proto">Ad-Free</span></div>
-              <div class="row-desc">Distraction-free HD video player with PiP mini-dock</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="movies">
-            <span class="row-icon">MV</span>
-            <div class="row-info">
-              <div class="row-title">180 Movies <span class="pill-proto">Watchlist</span></div>
-              <div class="row-desc">Personal film &amp; series tracker synced with 180 Critics</div>
-            </div>
-            <span class="row-arrow">Open</span>
-          </button>
-
-          <button type="button" class="app-row" data-proto="vpn">
-            <span class="row-icon">VPN</span>
-            <div class="row-info">
-              <div class="row-title">180 VPN &amp; Proxy <span class="pill-proto">WireGuard + Relay</span></div>
-              <div class="row-desc">NetShield ad-blocker, Kill Switch, server nodes &amp; Fullscreen Web Proxy</div>
-            </div>
-            <span class="row-arrow">Open</span>
+        <!-- Music: Off Pill Directly Below Search Bar (Exact Screenshot Placement) -->
+        <div class="music-row-center">
+          <button type="button" id="musicTogglePill" class="music-glass-pill">
+            <span class="music-dot"></span>
+            <span id="musicPillLabel">Music: Off</span>
           </button>
         </div>
+
+        <!-- Clean Quick-Access App Chips -->
+        <div class="quick-apps-row">
+          <button type="button" class="mini-glass-pill app-link" data-proto="ai">180 AI</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="critics">Critics ★</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="mail">Mail</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="drive">Drive</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="docs">Docs</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="sheets">Sheets</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="slides">Slides</button>
+          <button type="button" class="mini-glass-pill app-link" data-proto="vpn">VPN</button>
+        </div>
+
+        <div id="syncStatusBanner" class="sync-subtle-text">180 Digital, Co. · Project Hailmary</div>
+
+        <!-- Search + AI Overview + Images Results -->
+        <section id="combinedResultsSection" class="results-stage" hidden></section>
       </section>
+
+      <!-- Right Floating Liquid Glass Widget: Note -->
+      <aside id="widgetNoteCard" class="glass-widget-card">
+        <div class="widget-head">
+          <div class="widget-title-group">
+            <span class="widget-icon-blue">📄</span>
+            <span>Note</span>
+          </div>
+          <button type="button" class="widget-close-btn" data-close-widget="widgetNoteCard" title="Close Widget">&times;</button>
+        </div>
+        <textarea id="desktopQuickNote" class="widget-note-area" placeholder="Write something to remember..."></textarea>
+        <div class="widget-foot-row">
+          <span class="widget-saved-muted">Saved on this device</span>
+          <span class="widget-green-g">180</span>
+        </div>
+      </aside>
     </main>
 
-    <!-- Minimal Footer -->
-    <footer class="hub-footer">
-      <span>180 Digital, Co. · Project Hailmary · Free &amp; Private</span>
-      <button type="button" id="musicTogglePill" class="music-pill" title="Toggle Soft Ambient Lofi Audio">
-        <span class="music-dot"></span>
-        <span id="musicPillLabel">Music: Off</span>
-      </button>
-    </footer>
+    <!-- Bottom-Right Floating "+ Add widget" Pill (Exact Screenshot Match) -->
+    <div class="add-widget-wrap">
+      <div id="addWidgetPopover" class="widget-picker-popover" hidden>
+        <div class="launcher-label">Desktop Widgets</div>
+        <button type="button" class="spot-item" data-restore-widget="widgetClockCard">🕒 Clock Widget</button>
+        <button type="button" class="spot-item" data-restore-widget="widgetNoteCard">📄 Quick Note Widget</button>
+        <button type="button" id="openCodenamesBtn" class="spot-item">🚀 Project Hailmary Roadmap</button>
+      </div>
+      <button type="button" id="addWidgetFab" class="add-widget-fab">+ &nbsp;Add widget</button>
+    </div>
+  </div>
+
+  <!-- Slide-Out ☰ Menu Drawer -->
+  <div id="menuDrawerBackdrop" class="modal-backdrop" hidden>
+    <aside class="glass-drawer">
+      <div class="drawer-head">
+        <strong>☰ 180 Menu</strong>
+        <button type="button" id="closeMenuDrawerBtn" class="icon-btn">&times;</button>
+      </div>
+
+      <div class="drawer-block">
+        <h3>Appearance</h3>
+        <div class="drawer-row-between">
+          <span>Mode (Light / Dark)</span>
+          <button type="button" id="themeToggleBtn" class="btn-secondary">Switch Mode</button>
+        </div>
+      </div>
+
+      <div class="drawer-block">
+        <h3>Account &amp; Workspace Vault</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+          <button type="button" id="drawerAccountBtn" class="btn-primary">Sign In / Out</button>
+          <button type="button" id="drawerBackupBtn" class="btn-secondary">Backup .180</button>
+        </div>
+      </div>
+
+      <div class="drawer-block">
+        <h3>All 16 Built-In Apps</h3>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px;">
+          <button type="button" class="btn-secondary" data-proto="ai">180 AI</button>
+          <button type="button" class="btn-secondary" data-proto="critics">180 Critics ★</button>
+          <button type="button" class="btn-secondary" data-proto="mail">180 Mail</button>
+          <button type="button" class="btn-secondary" data-proto="drive">180 Drive</button>
+          <button type="button" class="btn-secondary" data-proto="docs">180 Docs</button>
+          <button type="button" class="btn-secondary" data-proto="sheets">180 Sheets</button>
+          <button type="button" class="btn-secondary" data-proto="slides">180 Slides</button>
+          <button type="button" class="btn-secondary" data-proto="calendar">180 Calendar</button>
+          <button type="button" class="btn-secondary" data-proto="pass">180 Pass</button>
+          <button type="button" class="btn-secondary" data-proto="maps">180 Maps</button>
+          <button type="button" class="btn-secondary" data-proto="translate">180 Translate</button>
+          <button type="button" class="btn-secondary" data-proto="vpn">180 VPN &amp; Proxy</button>
+        </div>
+      </div>
+    </aside>
   </div>
 
   <!-- Floating Picture-in-Picture Minimized App Dock -->
@@ -284,50 +217,41 @@
 
   <!-- Unified 180 Account Sign-In / Vault Sync Modal -->
   <div id="accountBackdrop" class="modal-backdrop" hidden>
-    <div class="spotlight-box" style="max-width:410px;padding:20px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:14px;border-bottom:1px solid var(--border-hairline);">
-        <div style="display:flex;align-items:center;gap:8px;">
-          <span class="brand-icon" style="width:22px;height:22px;">
-            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"><path d="M2.5 10.5a5.5 5.5 0 0 1 11 0" /><circle cx="8" cy="10.5" r="1.4" fill="#ffffff" stroke="none" /></svg>
-          </span>
-          <h2 style="margin:0;font-size:15px;font-weight:700;">180 Account</h2>
-        </div>
-        <button type="button" id="closeAccountBtn" class="icon-btn" style="width:28px;height:28px;">&times;</button>
+    <div class="spotlight-box" style="max-width:400px;padding:20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:14px;border-bottom:1px solid var(--border-subtle);">
+        <h2 style="margin:0;font-size:15px;font-weight:700;">180 Account</h2>
+        <button type="button" id="closeAccountBtn" class="icon-btn">&times;</button>
       </div>
 
-      <!-- Signed-Out View -->
       <form id="accountSignInForm" style="display:flex;flex-direction:column;gap:11px;">
         <p style="margin:0;font-size:12.5px;line-height:1.5;color:var(--text-secondary);">
-          Create or sign in to your local <strong>180 Account</strong> (<code>@180digital.co</code>) to automatically save all Docs, Sheets, Slides, Mail, Drive files, Passwords, and Critics ratings on this device. Zero cloud tracking.
+          Sign in to your local <strong>180 Account</strong> (<code>@180digital.co</code>) to automatically save all Docs, Sheets, Slides, Mail, Drive files, Passwords, and Critics ratings on this device.
         </p>
         <div style="display:flex;flex-direction:column;gap:4px;">
-          <label style="font-size:11.5px;font-weight:600;color:var(--text-secondary);" for="accDisplayNameInp">Display Name</label>
-          <input type="text" id="accDisplayNameInp" placeholder="e.g. Sean" style="padding:8px 11px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13.5px;" required />
+          <label style="font-size:11.5px;font-weight:600;" for="accDisplayNameInp">Display Name</label>
+          <input type="text" id="accDisplayNameInp" placeholder="e.g. Sean" style="padding:8px 11px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13.5px;" required />
         </div>
         <div style="display:flex;flex-direction:column;gap:4px;">
-          <label style="font-size:11.5px;font-weight:600;color:var(--text-secondary);" for="accHandleInp">180 Email Handle</label>
-          <div style="display:flex;align-items:center;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);overflow:hidden;">
+          <label style="font-size:11.5px;font-weight:600;" for="accHandleInp">180 Email Handle</label>
+          <div style="display:flex;align-items:center;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-input);overflow:hidden;">
             <input type="text" id="accHandleInp" placeholder="sean" style="flex:1;padding:8px 11px;border:none;outline:none;background:transparent;color:var(--text-primary);font-size:13.5px;" required />
-            <span style="padding:0 10px;font-size:12px;color:var(--text-muted);font-weight:600;">@180digital.co</span>
+            <span style="padding:0 10px;font-size:12px;color:var(--text-muted);">@180digital.co</span>
           </div>
         </div>
-        <button type="submit" class="btn-primary" style="height:36px;width:100%;margin-top:4px;">Sign In &amp; Enable Local Sync</button>
+        <button type="submit" class="btn-primary" style="height:36px;width:100%;">Sign In &amp; Enable Local Sync</button>
       </form>
 
-      <!-- Signed-In Profile & .180 Backup View -->
       <div id="accountSignedInView" hidden style="display:flex;flex-direction:column;gap:12px;">
-        <div style="padding:12px;border-radius:10px;background:var(--surface-row);border:1px solid var(--border-focus);">
+        <div style="padding:12px;border-radius:12px;background:var(--surface-row);border:1px solid var(--accent-sky);">
           <div style="font-size:15px;font-weight:700;" id="accActiveName">Sean</div>
-          <div style="font-size:12px;color:#a78bfa;font-weight:600;margin-top:2px;" id="accActiveEmail">sean@180digital.co</div>
-          <div style="font-size:11.5px;color:var(--live-green);margin-top:6px;">● Auto-saving all 16 apps to encrypted local storage</div>
+          <div style="font-size:12px;color:var(--accent-sky);font-weight:600;margin-top:2px;" id="accActiveEmail">sean@180digital.co</div>
+          <div style="font-size:11.5px;color:var(--text-secondary);margin-top:6px;">● Auto-saving all 16 apps locally</div>
         </div>
-
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-          <button type="button" id="exportVaultBtn" class="btn-primary" style="height:34px;">Backup .180 File</button>
-          <button type="button" id="importVaultBtn" class="btn-secondary" style="height:34px;">Restore .180 File</button>
+          <button type="button" id="exportVaultBtn" class="btn-primary" style="height:34px;">Backup .180</button>
+          <button type="button" id="importVaultBtn" class="btn-secondary" style="height:34px;">Restore .180</button>
         </div>
-
-        <button type="button" id="accountSignOutBtn" class="btn-secondary" style="height:32px;width:100%;color:#ff6874;">Sign Out &amp; Clear Session</button>
+        <button type="button" id="accountSignOutBtn" class="btn-secondary" style="height:32px;width:100%;color:#ef4444;">Sign Out</button>
       </div>
     </div>
   </div>
@@ -335,9 +259,9 @@
   <!-- Codenames & Launch Roadmap Modal -->
   <div id="codenamesBackdrop" class="modal-backdrop" hidden>
     <div class="spotlight-box" style="max-width:520px;padding:18px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--border-hairline);">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--border-subtle);">
         <h2 style="margin:0;font-size:15px;font-weight:700;">180 Project Codenames &amp; Roadmap</h2>
-        <button type="button" id="closeCodenamesBtn" class="icon-btn" style="width:28px;height:28px;">&times;</button>
+        <button type="button" id="closeCodenamesBtn" class="icon-btn">&times;</button>
       </div>
       <div id="codenamesList" style="display:flex;flex-direction:column;gap:8px;max-height:380px;overflow-y:auto;"></div>
     </div>
@@ -347,10 +271,6 @@
   <div id="spotlightBackdrop" class="modal-backdrop" hidden>
     <div class="spotlight-box">
       <div class="spotlight-input-row">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <circle cx="7" cy="7" r="4.8" />
-          <line x1="10.8" y1="10.8" x2="14.2" y2="14.2" />
-        </svg>
         <input type="text" id="spotlightInput" placeholder="Search apps, 180 Critics, files, emails, or ask 180 AI..." autocomplete="off" />
         <kbd>ESC</kbd>
       </div>
@@ -363,13 +283,13 @@
     <div id="protoWindow" class="proto-window">
       <div class="proto-window-head">
         <div class="proto-head-left">
-          <span class="row-icon accent" id="protoWinBadge">AI</span>
+          <span class="tile-badge accent" id="protoWinBadge" style="width:24px;height:24px;">AI</span>
           <h2 id="protoWinHeading">180 App</h2>
-          <span id="protoWinSubtag" class="pill-live">100% Free · Encrypted</span>
+          <span id="protoWinSubtag" class="pill-proto">100% Free · Encrypted</span>
         </div>
         <div class="proto-head-actions">
           <button type="button" id="toggleAppCopilotBtn" class="btn-secondary" style="height:28px;font-size:12px;">Ask 180 AI</button>
-          <button type="button" id="minimizeAppBtn" class="btn-secondary" style="height:28px;font-size:12px;" title="Minimize to Floating Dock">— Dock</button>
+          <button type="button" id="minimizeAppBtn" class="btn-secondary" style="height:28px;font-size:12px;">— Dock</button>
           <button type="button" id="toggleAppFullscreenBtn" class="btn-secondary" style="height:28px;font-size:12px;">⛶ Fullscreen</button>
           <button type="button" id="closeProtoModalBtn" class="icon-btn" title="Close (Esc)">&times;</button>
         </div>
@@ -378,7 +298,6 @@
       <div class="proto-workspace-split">
         <div id="protoWinBody" class="proto-window-body"></div>
 
-        <!-- Embedded Inside-App 180 AI Copilot Drawer -->
         <aside id="appCopilotDrawer" class="app-copilot-drawer" hidden>
           <div class="copilot-head">
             <span>Ask 180 AI · Context-Aware</span>
@@ -401,5 +320,127 @@
     }
   </script>
   <script src="script.js"></script>
+  <script>
+    (function() {
+      /* 1. Cursor-Responsive Liquid Glass Tilt & Specular Highlight on the Single 180 Brand Tile */
+      var brandTile = document.getElementById("brandHomeLink");
+      var specEl = brandTile ? brandTile.querySelector(".liquid-specular") : null;
+      var cursorRing = document.getElementById("liquidCursorRing");
+
+      document.addEventListener("mousemove", function(e) {
+        if (cursorRing) {
+          cursorRing.style.left = e.clientX + "px";
+          cursorRing.style.top = e.clientY + "px";
+        }
+        if (brandTile && specEl) {
+          var rect = brandTile.getBoundingClientRect();
+          var cx = rect.left + rect.width / 2;
+          var cy = rect.top + rect.height / 2;
+          var dx = (e.clientX - cx) / 28;
+          var dy = (e.clientY - cy) / 28;
+          var clampX = Math.max(-9, Math.min(9, dx));
+          var clampY = Math.max(-9, Math.min(9, dy));
+          brandTile.style.transform = "perspective(700px) rotateX(" + (-clampY) + "deg) rotateY(" + clampX + "deg)";
+          var relX = ((e.clientX - rect.left) / rect.width) * 100;
+          var relY = ((e.clientY - rect.top) / rect.height) * 100;
+          specEl.style.background = "radial-gradient(circle at " + relX + "% " + relY + "%, rgba(255,255,255,0.85) 0%, rgba(14,165,233,0.12) 45%, transparent 72%)";
+        }
+      });
+
+      /* 2. Live Clock Widget (12-hour / 24-hour Toggle) */
+      var use24Hour = false;
+      var fmtBtn = document.getElementById("toggleHourFormatBtn");
+      var bigTimeEl = document.getElementById("bigWidgetClockTime");
+      var bigDateEl = document.getElementById("bigWidgetClockDate");
+      if (fmtBtn) {
+        fmtBtn.onclick = function() {
+          use24Hour = !use24Hour;
+          fmtBtn.textContent = use24Hour ? "24-hour" : "12-hour";
+          tickWidgetClock();
+        };
+      }
+      function tickWidgetClock() {
+        var now = new Date();
+        if (bigTimeEl) {
+          bigTimeEl.textContent = now.toLocaleTimeString([], {
+            hour: "numeric",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: !use24Hour
+          });
+        }
+        if (bigDateEl) {
+          bigDateEl.textContent = now.toLocaleDateString([], {
+            weekday: "long",
+            month: "long",
+            day: "numeric"
+          });
+        }
+      }
+      tickWidgetClock();
+      setInterval(tickWidgetClock, 1000);
+
+      /* 3. Persistent Desktop Quick Note Widget */
+      var noteArea = document.getElementById("desktopQuickNote");
+      if (noteArea) {
+        try {
+          noteArea.value = localStorage.getItem("180_liquid_desktop_note") || "";
+        } catch (e) {}
+        noteArea.addEventListener("input", function() {
+          try { localStorage.setItem("180_liquid_desktop_note", noteArea.value); } catch (e) {}
+        });
+      }
+
+      /* 4. Widget Close & "+ Add widget" Restore Popover */
+      document.querySelectorAll("[data-close-widget]").forEach(function(btn) {
+        btn.onclick = function() {
+          var target = document.getElementById(btn.getAttribute("data-close-widget"));
+          if (target) target.hidden = true;
+        };
+      });
+      var addFab = document.getElementById("addWidgetFab");
+      var addPop = document.getElementById("addWidgetPopover");
+      if (addFab && addPop) {
+        addFab.onclick = function(e) {
+          e.stopPropagation();
+          addPop.hidden = !addPop.hidden;
+        };
+        document.addEventListener("click", function(e) {
+          if (!addPop.contains(e.target) && e.target !== addFab) addPop.hidden = true;
+        });
+      }
+      document.querySelectorAll("[data-restore-widget]").forEach(function(btn) {
+        btn.onclick = function() {
+          var target = document.getElementById(btn.getAttribute("data-restore-widget"));
+          if (target) target.hidden = false;
+          if (addPop) addPop.hidden = true;
+        };
+      });
+
+      /* 5. Menu Drawer & Sign Up Trigger */
+      var menuBtn = document.getElementById("openMenuDrawerBtn");
+      var menuBd = document.getElementById("menuDrawerBackdrop");
+      var closeMenuBtn = document.getElementById("closeMenuDrawerBtn");
+      if (menuBtn && menuBd) menuBtn.onclick = function() { menuBd.hidden = false; };
+      if (closeMenuBtn && menuBd) closeMenuBtn.onclick = function() { menuBd.hidden = true; };
+      if (menuBd) menuBd.onclick = function(e) { if (e.target === menuBd) menuBd.hidden = true; };
+
+      var signUpBtn = document.getElementById("signUpTopBtn");
+      if (signUpBtn) signUpBtn.onclick = function() {
+        if (typeof openAccountModal === "function") openAccountModal();
+      };
+
+      var dAccBtn = document.getElementById("drawerAccountBtn");
+      if (dAccBtn) dAccBtn.onclick = function() {
+        if (menuBd) menuBd.hidden = true;
+        if (typeof openAccountModal === "function") openAccountModal();
+      };
+
+      var dBakBtn = document.getElementById("drawerBackupBtn");
+      if (dBakBtn) dBakBtn.onclick = function() {
+        if (typeof exportDot180Backup === "function") exportDot180Backup();
+      };
+    })();
+  </script>
 </body>
 </html>
