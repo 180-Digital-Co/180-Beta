@@ -1,25 +1,169 @@
 var HUB_CODENAME = "Project Hailmary";
-var HUB_STORAGE_KEY = "180_project_hailmary_v1";
+var HUB_STORAGE_KEY = "180_project_hailmary_v3";
 
 var DEFAULT_CRITICS_CATALOG = new Array(
+  /* ================= 180 DEV'S PICKS: ALL 3D LEGEND OF ZELDA GAMES ================= */
   {
-    id: "cr_elden",
-    title: "Elden Ring: Shadow of the Erdtree",
+    id: "cr_oot",
+    title: "The Legend of Zelda: Ocarina of Time",
     category: "Games",
-    releaseYear: "2024",
-    developerOrStudio: "FromSoftware",
-    metascore: 95,
+    devPick: true,
+    releaseYear: "1998",
+    developerOrStudio: "Nintendo EAD",
+    metascore: 99,
     mustBadge: true,
-    summary: "An expansive, intricately layered dark-fantasy masterpiece that rivals standalone RPGs with unforgettable boss encounters and interconnected world design.",
+    summary: "The highest-rated game in Metacritic history—establishing Z-targeting, seamless 3D Hyrule exploration, time-travel dungeons, and unforgettable musical storytelling.",
     criticQuotes: new Array(
-      { outlet: "IGN", score: 100, quote: "Shadow of the Erdtree sets a new gold standard for action-RPG expansions." },
-      { outlet: "GameSpot", score: 100, quote: "A towering achievement in level interconnectedness, atmosphere, and mechanical mastery." },
-      { outlet: "PC Gamer", score: 95, quote: "Punishing, mysterious, and endlessly rewarding to explore." }
+      { outlet: "IGN", score: 100, quote: "A benchmark for interactive entertainment that defined 3D action-adventure design." },
+      { outlet: "GameSpot", score: 100, quote: "An incomparable masterpiece of atmosphere, dungeon architecture, and wonder." }
     ),
     userReviews: new Array(
-      { user: "Tarnished99", score: 9.5, comment: "Messmer and Midra are peak FromSoftware boss design." },
-      { user: "AlexK", score: 8.8, comment: "Massive map density and incredible soundtrack." }
+      { user: "180Dev", score: 10.0, comment: "180 Dev's Pick — Timeless perfection from Kokiri Forest to Ganon's Castle." },
+      { user: "HeroOfTime", score: 9.8, comment: "Forest Temple and Spirit Temple remain unmatched." }
     )
+  },
+  {
+    id: "cr_botw",
+    title: "The Legend of Zelda: Breath of the Wild",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2017",
+    developerOrStudio: "Nintendo EPD",
+    metascore: 97,
+    mustBadge: true,
+    summary: "Shattered open-world conventions with systemic chemistry physics, pure climb-anywhere freedom, and a hauntingly serene post-Calamity Hyrule.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 100, quote: "A masterclass in open-world design and a watershed moment for the Zelda series." },
+      { outlet: "Edge Magazine", score: 100, quote: "Nintendo reinvents its flagship series with breathtaking confidence." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.9, comment: "180 Dev's Pick — Pure discovery without hand-holding." }
+    )
+  },
+  {
+    id: "cr_totk",
+    title: "The Legend of Zelda: Tears of the Kingdom",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2023",
+    developerOrStudio: "Nintendo EPD",
+    metascore: 96,
+    mustBadge: true,
+    summary: "Expands Hyrule across sky islands and subterranean depths with physics-driven Ultrahand engineering and boundless creative problem-solving.",
+    criticQuotes: new Array(
+      { outlet: "GameSpot", score: 100, quote: "A triumph of open-ended game design and mechanical ingenuity." },
+      { outlet: "Edge Magazine", score: 100, quote: "An astonishing feat of interactive engineering." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.8, comment: "180 Dev's Pick — Ultrahand, Fuse, and the Depths make Hyrule feel limitless." }
+    )
+  },
+  {
+    id: "cr_windwaker",
+    title: "The Legend of Zelda: The Wind Waker",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2002",
+    developerOrStudio: "Nintendo EAD",
+    metascore: 96,
+    mustBadge: true,
+    summary: "Cel-shaded visual artistry that aged like a living painting, pairing high-seas Great Sea exploration with expressive emotion and a legendary final duel.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 96, quote: "A visual triumph and one of the most charming adventures Nintendo has ever crafted." },
+      { outlet: "Eurogamer", score: 100, quote: "Timeless cel-shaded beauty backed by classic Zelda dungeon craft." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.7, comment: "180 Dev's Pick — The Great Sea and Ganondorf's characterization are peak Zelda." }
+    )
+  },
+  {
+    id: "cr_majora",
+    title: "The Legend of Zelda: Majora's Mask",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2000",
+    developerOrStudio: "Nintendo EAD",
+    metascore: 95,
+    mustBadge: true,
+    summary: "A bold, surreal three-day clockwork masterpiece in Termina where transformation masks and deeply personal side quests elevate every hour before moonfall.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 99, quote: "The Empire Strikes Back of Nintendo 64—darker, deeper, and extraordinarily inventive." },
+      { outlet: "GameSpot", score: 93, quote: "Unforgettable world-building driven by its ingenious 72-hour time loop." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.8, comment: "180 Dev's Pick — Anju & Kafei and the Song of Healing hit harder than any other RPG." }
+    )
+  },
+  {
+    id: "cr_twilight",
+    title: "The Legend of Zelda: Twilight Princess",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2006",
+    developerOrStudio: "Nintendo EAD",
+    metascore: 95,
+    mustBadge: true,
+    summary: "A grand, cinematic dark-fantasy odyssey featuring Midna, Wolf Link transformations, horseback sword duels, and some of the series' strongest dungeons.",
+    criticQuotes: new Array(
+      { outlet: "1UP", score: 100, quote: "Epic in scale with unforgettable dungeon set-pieces like Arbiter's Grounds and Snowpeak." },
+      { outlet: "IGN", score: 95, quote: "A sweeping, atmospheric adventure with Midna as one of Nintendo's best companions." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.7, comment: "180 Dev's Pick — Midna's arc and the Dual Clawshots in City in the Sky are iconic." }
+    )
+  },
+  {
+    id: "cr_oot3d",
+    title: "The Legend of Zelda: Ocarina of Time 3D",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2011",
+    developerOrStudio: "Grezzo · Nintendo",
+    metascore: 94,
+    mustBadge: true,
+    summary: "The definitive remaster of Ocarina of Time with stereoscopic 3D depth, gyro aiming, touch-screen Iron Boots, and Master Quest included.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 95, quote: "The definitive way to experience one of the greatest video games ever made." },
+      { outlet: "Nintendo Life", score: 100, quote: "Crisp 3D visuals and smart quality-of-life upgrades polish a timeless classic." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.8, comment: "180 Dev's Pick — Water Temple with touch-screen Iron Boots is a dream." }
+    )
+  },
+  {
+    id: "cr_skyward",
+    title: "The Legend of Zelda: Skyward Sword",
+    category: "Games",
+    devPick: true,
+    releaseYear: "2011",
+    developerOrStudio: "Nintendo EAD",
+    metascore: 93,
+    mustBadge: true,
+    summary: "The origin story of the Master Sword, featuring orchestrated music, time-shift stones in Lanayru, and deeply puzzle-driven overworld design.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 100, quote: "A stirring origin legend with ingenious dungeon mechanics and heartfelt storytelling." },
+      { outlet: "Edge Magazine", score: 100, quote: "Ancient Cistern and Sandship stand among the cleverest dungeons ever designed." }
+    ),
+    userReviews: new Array(
+      { user: "180Dev", score: 9.4, comment: "180 Dev's Pick — Groose, Ghirahim, and the Ancient Cistern boss fight are peak." }
+    )
+  },
+
+  /* ================= FLAGSHIP GAMES ================= */
+  {
+    id: "cr_rdr2",
+    title: "Red Dead Redemption 2",
+    category: "Games",
+    releaseYear: "2018",
+    developerOrStudio: "Rockstar Games",
+    metascore: 97,
+    mustBadge: true,
+    summary: "An elegiac, hyper-detailed frontier epic featuring Arthur Morgan's unforgettable arc and one of the most living open worlds ever crafted.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 100, quote: "A sprawling, meticulous masterpiece of storytelling and world-building." },
+      { outlet: "The Guardian", score: 100, quote: "A landmark achievement in interactive drama." }
+    ),
+    userReviews: new Array({ user: "Outlaw1899", score: 9.5, comment: "Unmatched atmosphere and character writing." })
   },
   {
     id: "cr_bg3",
@@ -34,26 +178,37 @@ var DEFAULT_CRITICS_CATALOG = new Array(
       { outlet: "IGN", score: 100, quote: "A new high-water mark for CRPGs with extraordinary freedom and writing." },
       { outlet: "Eurogamer", score: 100, quote: "Dazzling in scope, warmth, and player agency." }
     ),
-    userReviews: new Array(
-      { user: "D20Master", score: 9.6, comment: "Every playthrough feels genuinely different." }
-    )
+    userReviews: new Array({ user: "D20Master", score: 9.6, comment: "Every playthrough feels genuinely different." })
   },
   {
-    id: "cr_totk",
-    title: "The Legend of Zelda: Tears of the Kingdom",
+    id: "cr_elden",
+    title: "Elden Ring: Shadow of the Erdtree",
     category: "Games",
-    releaseYear: "2023",
-    developerOrStudio: "Nintendo EPD",
-    metascore: 96,
+    releaseYear: "2024",
+    developerOrStudio: "FromSoftware",
+    metascore: 95,
     mustBadge: true,
-    summary: "Expands Hyrule across sky islands and subterranean depths with physics-driven Ultrahand engineering and boundless creative problem-solving.",
+    summary: "An expansive, intricately layered dark-fantasy masterpiece that rivals standalone RPGs with unforgettable boss encounters and interconnected world design.",
     criticQuotes: new Array(
-      { outlet: "GameSpot", score: 100, quote: "A triumph of open-ended game design and mechanical ingenuity." },
-      { outlet: "Edge Magazine", score: 100, quote: "An astonishing feat of interactive engineering." }
+      { outlet: "IGN", score: 100, quote: "Shadow of the Erdtree sets a new gold standard for action-RPG expansions." },
+      { outlet: "GameSpot", score: 100, quote: "A towering achievement in level interconnectedness and mechanical mastery." }
     ),
-    userReviews: new Array(
-      { user: "HyruleBuilder", score: 9.3, comment: "Ultrahand vehicles completely change exploration." }
-    )
+    userReviews: new Array({ user: "Tarnished99", score: 9.5, comment: "Messmer and Midra are peak FromSoftware boss design." })
+  },
+  {
+    id: "cr_odyssey",
+    title: "Super Mario Odyssey",
+    category: "Games",
+    releaseYear: "2017",
+    developerOrStudio: "Nintendo EPD",
+    metascore: 97,
+    mustBadge: true,
+    summary: "A globe-trotting 3D sandbox platformer brimming with Cappy capture transformations, dense Power Moon secrets, and effortless movement.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 100, quote: "A joyous, endlessly inventive celebration of 3D platforming." },
+      { outlet: "GameSpot", score: 100, quote: "Pure concentrated fun in every kingdom." }
+    ),
+    userReviews: new Array({ user: "CappyJump", score: 9.5, comment: "New Donk City festival is pure magic." })
   },
   {
     id: "cr_astro",
@@ -68,26 +223,37 @@ var DEFAULT_CRITICS_CATALOG = new Array(
       { outlet: "VGC", score: 100, quote: "The most joyful 3D platformer in a decade." },
       { outlet: "IGN", score: 90, quote: "Inventive from its opening seconds to its final credits." }
     ),
-    userReviews: new Array(
-      { user: "PlatformFan", score: 9.4, comment: "Every single level introduces a fresh gadget." }
-    )
+    userReviews: new Array({ user: "PlatformFan", score: 9.4, comment: "Every single level introduces a fresh gadget." })
   },
   {
-    id: "cr_rdr2",
-    title: "Red Dead Redemption 2",
+    id: "cr_gowr",
+    title: "God of War Ragnarök",
     category: "Games",
-    releaseYear: "2018",
-    developerOrStudio: "Rockstar Games",
-    metascore: 97,
+    releaseYear: "2022",
+    developerOrStudio: "Santa Monica Studio",
+    metascore: 94,
     mustBadge: true,
-    summary: "An elegiac, hyper-detailed frontier epic featuring Arthur Morgan's unforgettable arc and one of the most living open worlds ever crafted.",
+    summary: "A sweeping Norse saga conclusion pairing visceral Leviathan Axe and Blades of Chaos combat with deeply human father-son storytelling.",
     criticQuotes: new Array(
-      { outlet: "IGN", score: 100, quote: "A sprawling, meticulous masterpiece of storytelling and world-building." },
-      { outlet: "The Guardian", score: 100, quote: "A landmark achievement in interactive drama." }
+      { outlet: "IGN", score: 100, quote: "An enthralling spectacle and an emotional triumph." },
+      { outlet: "Game Informer", score: 95, quote: "Refines every combat and narrative thread from 2018." }
     ),
-    userReviews: new Array(
-      { user: "Outlaw1899", score: 9.5, comment: "Still unmatched in atmosphere and character writing." }
-    )
+    userReviews: new Array({ user: "Kratos9", score: 9.2, comment: "The Valhalla DLC and boss fights are stellar." })
+  },
+  {
+    id: "cr_witcher3",
+    title: "The Witcher 3: Wild Hunt",
+    category: "Games",
+    releaseYear: "2015",
+    developerOrStudio: "CD Projekt Red",
+    metascore: 93,
+    mustBadge: true,
+    summary: "A sprawling dark-fantasy epic where morally nuanced side quests and rich Slavic folklore set a lasting standard for open-world RPGs.",
+    criticQuotes: new Array(
+      { outlet: "GameSpot", score: 100, quote: "One of the finest role-playing games ever created." },
+      { outlet: "IGN", score: 93, quote: "Massive, atmospheric, and deeply rewarding." }
+    ),
+    userReviews: new Array({ user: "GeraltRivia", score: 9.6, comment: "Blood and Wine could have been a standalone game." })
   },
   {
     id: "cr_cyberpunk",
@@ -102,198 +268,7 @@ var DEFAULT_CRITICS_CATALOG = new Array(
       { outlet: "IGN", score: 90, quote: "Phantom Liberty completes Cyberpunk 2077's remarkable redemption." },
       { outlet: "GamesRadar+", score: 90, quote: "Taut espionage storytelling with stellar performances." }
     ),
-    userReviews: new Array(
-      { user: "NetrunnerV", score: 9.1, comment: "Dogtown and the relic skill tree are incredible." }
-    )
-  },
-  {
-    id: "cr_dune2",
-    title: "Dune: Part Two",
-    category: "Movies",
-    releaseYear: "2024",
-    developerOrStudio: "Denis Villeneuve · Warner Bros.",
-    metascore: 79,
-    mustBadge: true,
-    summary: "Visually seismic sci-fi filmmaking that pairs monumental IMAX cinematography and thunderous sound design with tragic mythic storytelling.",
-    criticQuotes: new Array(
-      { outlet: "Empire", score: 100, quote: "A sci-fi epic of staggering scale and visceral theatrical power." },
-      { outlet: "The Guardian", score: 80, quote: "Villeneuve delivers pure big-screen spectacle with operatic weight." },
-      { outlet: "IndieWire", score: 83, quote: "Austin Butler and Rebecca Ferguson steal every scene." }
-    ),
-    userReviews: new Array(
-      { user: "CinemaBuff", score: 9.4, comment: "The sandworm riding sequence in IMAX is unforgettable." },
-      { user: "SciFiFan", score: 9.1, comment: "Hans Zimmer's score shakes the entire theater." }
-    )
-  },
-  {
-    id: "cr_oppenheimer",
-    title: "Oppenheimer",
-    category: "Movies",
-    releaseYear: "2023",
-    developerOrStudio: "Christopher Nolan · Universal",
-    metascore: 90,
-    mustBadge: true,
-    summary: "A relentless, breathless biographical thriller examining genius, moral consequence, and the dawn of the atomic age.",
-    criticQuotes: new Array(
-      { outlet: "Los Angeles Times", score: 100, quote: "Nolan's most urgent, devastating, and morally complex film." },
-      { outlet: "The Telegraph", score: 100, quote: "Cillian Murphy delivers a towering, haunted performance." }
-    ),
-    userReviews: new Array(
-      { user: "FilmReel", score: 9.2, comment: "The Trinity test sequence had the entire cinema dead silent." }
-    )
-  },
-  {
-    id: "cr_spiderverse",
-    title: "Spider-Man: Across the Spider-Verse",
-    category: "Movies",
-    releaseYear: "2023",
-    developerOrStudio: "Sony Pictures Animation",
-    metascore: 86,
-    mustBadge: true,
-    summary: "A dazzling visual revolution where every dimension is rendered in its own living comic-book art style, anchored by heartfelt family drama.",
-    criticQuotes: new Array(
-      { outlet: "Variety", score: 90, quote: "Pushes theatrical animation into bold, uncharted territory." },
-      { outlet: "Empire", score: 100, quote: "Every single frame looks like a museum-grade graphic novel." }
-    ),
-    userReviews: new Array(
-      { user: "MilesG", score: 9.4, comment: "Gwen's watercolor world and Hobie Brown steal the show." }
-    )
-  },
-  {
-    id: "cr_darkknight",
-    title: "The Dark Knight",
-    category: "Movies",
-    releaseYear: "2008",
-    developerOrStudio: "Christopher Nolan · Warner Bros.",
-    metascore: 84,
-    mustBadge: true,
-    summary: "A taut urban crime saga that redefined comic-book cinema through practical IMAX stunt work and Heath Ledger's iconic Joker.",
-    criticQuotes: new Array(
-      { outlet: "Rolling Stone", score: 90, quote: "Haunting, visionary filmmaking that transcends its genre." },
-      { outlet: "Chicago Sun-Times", score: 100, quote: "Not a simplistic tale of good and evil, but a gripping tragedy." }
-    ),
-    userReviews: new Array(
-      { user: "Gotham2008", score: 9.6, comment: "The interrogation scene and bank heist remain untouchable." }
-    )
-  },
-  {
-    id: "cr_interstellar",
-    title: "Interstellar",
-    category: "Movies",
-    releaseYear: "2014",
-    developerOrStudio: "Christopher Nolan · Paramount",
-    metascore: 74,
-    mustBadge: true,
-    summary: "An ambitious relativistic space odyssey balancing black-hole astrophysics with a deeply emotional father-daughter bond.",
-    criticQuotes: new Array(
-      { outlet: "Empire", score: 100, quote: "Audacious, awe-inspiring cosmic cinema." },
-      { outlet: "The Washington Post", score: 88, quote: "A thrilling reminder of why big-screen spectacle exists." }
-    ),
-    userReviews: new Array(
-      { user: "Endurance77", score: 9.5, comment: "Miller's planet and the docking sequence are perfection." }
-    )
-  },
-  {
-    id: "cr_eeaao",
-    title: "Everything Everywhere All at Once",
-    category: "Movies",
-    releaseYear: "2022",
-    developerOrStudio: "Daniels · A24",
-    metascore: 81,
-    mustBadge: true,
-    summary: "A wildly inventive multiverse martial-arts comedy that channels maximalist chaos into a deeply moving story about empathy and family.",
-    criticQuotes: new Array(
-      { outlet: "IndieWire", score: 91, quote: "Michelle Yeoh commands every universe with grace and ferocity." },
-      { outlet: "The New York Times", score: 90, quote: "Exuberant, big-hearted, and endlessly surprising." }
-    ),
-    userReviews: new Array(
-      { user: "A24Watcher", score: 9.0, comment: "Hilarious and unexpectedly emotional." }
-    )
-  },
-  {
-    id: "cr_severance",
-    title: "Severance (Season 2)",
-    category: "TV",
-    releaseYear: "2025",
-    developerOrStudio: "Apple TV+",
-    metascore: 87,
-    mustBadge: true,
-    summary: "Razor-sharp corporate surrealism combined with taut psychological suspense, immaculate symmetry, and powerhouse ensemble performances.",
-    criticQuotes: new Array(
-      { outlet: "Variety", score: 92, quote: "Expands Lumon's eerie mythology without losing emotional tension." },
-      { outlet: "The Hollywood Reporter", score: 88, quote: "Every frame is composed like a modernist painting." }
-    ),
-    userReviews: new Array(
-      { user: "Macrodata4", score: 9.3, comment: "The cinematography and pacing are unmatched." }
-    )
-  },
-  {
-    id: "cr_arcane",
-    title: "Arcane (Season 2)",
-    category: "TV",
-    releaseYear: "2024",
-    developerOrStudio: "Fortiche · Netflix",
-    metascore: 86,
-    mustBadge: true,
-    summary: "Painterly hand-crafted animation and emotionally devastating character arcs bring Piltover and Zaun's conflict to a breathtaking crescendo.",
-    criticQuotes: new Array(
-      { outlet: "IGN", score: 90, quote: "A visual masterclass in animated storytelling." },
-      { outlet: "Paste Magazine", score: 92, quote: "Every frame looks like a bespoke oil painting in motion." }
-    ),
-    userReviews: new Array(
-      { user: "JinxPowder", score: 9.4, comment: "Fortiche set a bar no other animated series has touched." }
-    )
-  },
-  {
-    id: "cr_tlou",
-    title: "The Last of Us (Season 1)",
-    category: "TV",
-    releaseYear: "2023",
-    developerOrStudio: "HBO",
-    metascore: 84,
-    mustBadge: true,
-    summary: "A faithful, emotionally resonant adaptation anchored by Pedro Pascal and Bella Ramsey's chemistry across a ravaged post-pandemic America.",
-    criticQuotes: new Array(
-      { outlet: "Empire", score: 100, quote: "The finest video game adaptation ever brought to television." },
-      { outlet: "Rolling Stone", score: 90, quote: "Episode 3 alone is an all-time television milestone." }
-    ),
-    userReviews: new Array(
-      { user: "Firefly01", score: 9.1, comment: "Captures the exact heart of the game." }
-    )
-  },
-  {
-    id: "cr_breakingbad",
-    title: "Breaking Bad (Complete Series)",
-    category: "TV",
-    releaseYear: "2013",
-    developerOrStudio: "Vince Gilligan · AMC",
-    metascore: 96,
-    mustBadge: true,
-    summary: "An operatic, tightly plotted transformation of a mild-mannered chemistry teacher into a ruthless kingpin, culminating in a flawless finale.",
-    criticQuotes: new Array(
-      { outlet: "TIME", score: 100, quote: "A masterwork of modern serialized drama." },
-      { outlet: "The A.V. Club", score: 100, quote: "Uncompromising, thrilling, and brilliantly acted." }
-    ),
-    userReviews: new Array(
-      { user: "Heisenberg", score: 9.8, comment: "Ozymandias is the greatest TV episode ever made." }
-    )
-  },
-  {
-    id: "cr_180suite",
-    title: "180 Suite & 180 Browser",
-    category: "Software",
-    releaseYear: "2026",
-    developerOrStudio: "180 Digital, Co.",
-    metascore: 95,
-    mustBadge: true,
-    summary: "A zero-tracking, client-side encrypted productivity and privacy ecosystem uniting Docs, Sheets, Slides, Mail, VPN, and symbolic AI in one fast workspace.",
-    criticQuotes: new Array(
-      { outlet: "OpenSource Weekly", score: 96, quote: "Proves flagship productivity software doesn't need telemetry or subscriptions." },
-      { outlet: "Privacy Ledger", score: 94, quote: "Clean architecture with instant local math and encrypted vaults." }
-    ),
-    userReviews: new Array(
-      { user: "SeanW180", score: 9.8, comment: "100% free forever with zero ads or tracking." }
-    )
+    userReviews: new Array({ user: "NetrunnerV", score: 9.1, comment: "Dogtown and the relic skill tree are incredible." })
   },
   {
     id: "cr_mixeddemo",
@@ -308,15 +283,230 @@ var DEFAULT_CRITICS_CATALOG = new Array(
       { outlet: "Game Informer", score: 65, quote: "Strong visual mood on Dazra, held back by predictable quest structure." },
       { outlet: "Eurogamer", score: 50, quote: "Feels more like a standard faction questline than a transformative expansion." }
     ),
-    userReviews: new Array(
-      { user: "SpaceExplorer", score: 5.8, comment: "Great art direction, wish there were new ship parts." }
-    )
+    userReviews: new Array({ user: "SpaceExplorer", score: 5.8, comment: "Great art direction, wish there were new ship parts." })
+  },
+
+  /* ================= BLOCKBUSTER MOVIES ================= */
+  {
+    id: "cr_lotr_rotk",
+    title: "The Lord of the Rings: The Return of the King",
+    category: "Movies",
+    releaseYear: "2003",
+    developerOrStudio: "Peter Jackson · New Line Cinema",
+    metascore: 94,
+    mustBadge: true,
+    summary: "Winner of 11 Academy Awards—a monumental fantasy conclusion uniting breathtaking practical battle scale with unforgettable emotional payoff.",
+    criticQuotes: new Array(
+      { outlet: "The New York Times", score: 100, quote: "A towering achievement in popular filmmaking." },
+      { outlet: "Empire", score: 100, quote: "Majestic, moving, and operatic." }
+    ),
+    userReviews: new Array({ user: "GondorCalls", score: 9.7, comment: "The Ride of the Rohirrim gives chills every time." })
+  },
+  {
+    id: "cr_oppenheimer",
+    title: "Oppenheimer",
+    category: "Movies",
+    releaseYear: "2023",
+    developerOrStudio: "Christopher Nolan · Universal",
+    metascore: 90,
+    mustBadge: true,
+    summary: "A relentless, breathless biographical thriller examining genius, moral consequence, and the dawn of the atomic age.",
+    criticQuotes: new Array(
+      { outlet: "Los Angeles Times", score: 100, quote: "Nolan's most urgent, devastating, and morally complex film." },
+      { outlet: "The Telegraph", score: 100, quote: "Cillian Murphy delivers a towering, haunted performance." }
+    ),
+    userReviews: new Array({ user: "FilmReel", score: 9.2, comment: "The Trinity test sequence had the entire cinema dead silent." })
+  },
+  {
+    id: "cr_spiderverse",
+    title: "Spider-Man: Across the Spider-Verse",
+    category: "Movies",
+    releaseYear: "2023",
+    developerOrStudio: "Sony Pictures Animation",
+    metascore: 86,
+    mustBadge: true,
+    summary: "A dazzling visual revolution where every dimension is rendered in its own living comic-book art style, anchored by heartfelt family drama.",
+    criticQuotes: new Array(
+      { outlet: "Variety", score: 90, quote: "Pushes theatrical animation into bold, uncharted territory." },
+      { outlet: "Empire", score: 100, quote: "Every single frame looks like a museum-grade graphic novel." }
+    ),
+    userReviews: new Array({ user: "MilesG", score: 9.4, comment: "Gwen's watercolor world and Hobie Brown steal the show." })
+  },
+  {
+    id: "cr_darkknight",
+    title: "The Dark Knight",
+    category: "Movies",
+    releaseYear: "2008",
+    developerOrStudio: "Christopher Nolan · Warner Bros.",
+    metascore: 84,
+    mustBadge: true,
+    summary: "A taut urban crime saga that redefined comic-book cinema through practical IMAX stunt work and Heath Ledger's iconic Joker.",
+    criticQuotes: new Array(
+      { outlet: "Rolling Stone", score: 90, quote: "Haunting, visionary filmmaking that transcends its genre." },
+      { outlet: "Chicago Sun-Times", score: 100, quote: "Not a simplistic tale of good and evil, but a gripping tragedy." }
+    ),
+    userReviews: new Array({ user: "Gotham2008", score: 9.6, comment: "The interrogation scene and bank heist remain untouchable." })
+  },
+  {
+    id: "cr_eeaao",
+    title: "Everything Everywhere All at Once",
+    category: "Movies",
+    releaseYear: "2022",
+    developerOrStudio: "Daniels · A24",
+    metascore: 81,
+    mustBadge: true,
+    summary: "A wildly inventive multiverse martial-arts comedy that channels maximalist chaos into a deeply moving story about empathy and family.",
+    criticQuotes: new Array(
+      { outlet: "IndieWire", score: 91, quote: "Michelle Yeoh commands every universe with grace and ferocity." },
+      { outlet: "The New York Times", score: 90, quote: "Exuberant, big-hearted, and endlessly surprising." }
+    ),
+    userReviews: new Array({ user: "A24Watcher", score: 9.0, comment: "Hilarious and unexpectedly emotional." })
+  },
+  {
+    id: "cr_bladerunner2049",
+    title: "Blade Runner 2049",
+    category: "Movies",
+    releaseYear: "2017",
+    developerOrStudio: "Denis Villeneuve · Warner Bros.",
+    metascore: 81,
+    mustBadge: true,
+    summary: "Roger Deakins' Oscar-winning cinematography and haunting existential storytelling expand Ridley Scott's neo-noir world with mesmerizing patience.",
+    criticQuotes: new Array(
+      { outlet: "The Guardian", score: 100, quote: "A visually intoxicating sci-fi masterwork." },
+      { outlet: "Empire", score: 100, quote: "Hypnotic, soulful, and awe-inspiring." }
+    ),
+    userReviews: new Array({ user: "OfficerKD6", score: 9.3, comment: "Every frame is pure art." })
+  },
+  {
+    id: "cr_dune2",
+    title: "Dune: Part Two",
+    category: "Movies",
+    releaseYear: "2024",
+    developerOrStudio: "Denis Villeneuve · Warner Bros.",
+    metascore: 79,
+    mustBadge: true,
+    summary: "Visually seismic sci-fi filmmaking that pairs monumental IMAX cinematography and thunderous sound design with tragic mythic storytelling.",
+    criticQuotes: new Array(
+      { outlet: "Empire", score: 100, quote: "A sci-fi epic of staggering scale and visceral theatrical power." },
+      { outlet: "The Guardian", score: 80, quote: "Villeneuve delivers pure big-screen spectacle with operatic weight." }
+    ),
+    userReviews: new Array({ user: "CinemaBuff", score: 9.4, comment: "The sandworm riding sequence in IMAX is unforgettable." })
+  },
+  {
+    id: "cr_inception",
+    title: "Inception",
+    category: "Movies",
+    releaseYear: "2010",
+    developerOrStudio: "Christopher Nolan · Warner Bros.",
+    metascore: 74,
+    mustBadge: true,
+    summary: "An intricate multi-layered heist thriller set inside shared dream architecture, propelled by rotating-hallway choreography and Hans Zimmer's score.",
+    criticQuotes: new Array(
+      { outlet: "Empire", score: 100, quote: "Smart, dizzying, and relentlessly entertaining." },
+      { outlet: "Variety", score: 90, quote: "A towering feat of structural imagination." }
+    ),
+    userReviews: new Array({ user: "TotemSpin", score: 9.4, comment: "Still one of the sharpest sci-fi thrillers ever filmed." })
+  },
+  {
+    id: "cr_interstellar",
+    title: "Interstellar",
+    category: "Movies",
+    releaseYear: "2014",
+    developerOrStudio: "Christopher Nolan · Paramount",
+    metascore: 74,
+    mustBadge: true,
+    summary: "An ambitious relativistic space odyssey balancing black-hole astrophysics with a deeply emotional father-daughter bond.",
+    criticQuotes: new Array(
+      { outlet: "Empire", score: 100, quote: "Audacious, awe-inspiring cosmic cinema." },
+      { outlet: "The Washington Post", score: 88, quote: "A thrilling reminder of why big-screen spectacle exists." }
+    ),
+    userReviews: new Array({ user: "Endurance77", score: 9.5, comment: "Miller's planet and the docking sequence are perfection." })
+  },
+
+  /* ================= ACCLAIMED TV SERIES ================= */
+  {
+    id: "cr_breakingbad",
+    title: "Breaking Bad (Complete Series)",
+    category: "TV",
+    releaseYear: "2013",
+    developerOrStudio: "Vince Gilligan · AMC",
+    metascore: 96,
+    mustBadge: true,
+    summary: "An operatic, tightly plotted transformation of a mild-mannered chemistry teacher into a ruthless kingpin, culminating in a flawless finale.",
+    criticQuotes: new Array(
+      { outlet: "TIME", score: 100, quote: "A masterwork of modern serialized drama." },
+      { outlet: "The A.V. Club", score: 100, quote: "Uncompromising, thrilling, and brilliantly acted." }
+    ),
+    userReviews: new Array({ user: "Heisenberg", score: 9.8, comment: "Ozymandias is the greatest TV episode ever made." })
+  },
+  {
+    id: "cr_severance",
+    title: "Severance (Season 2)",
+    category: "TV",
+    releaseYear: "2025",
+    developerOrStudio: "Apple TV+",
+    metascore: 87,
+    mustBadge: true,
+    summary: "Razor-sharp corporate surrealism combined with taut psychological suspense, immaculate symmetry, and powerhouse ensemble performances.",
+    criticQuotes: new Array(
+      { outlet: "Variety", score: 92, quote: "Expands Lumon's eerie mythology without losing emotional tension." },
+      { outlet: "The Hollywood Reporter", score: 88, quote: "Every frame is composed like a modernist painting." }
+    ),
+    userReviews: new Array({ user: "Macrodata4", score: 9.3, comment: "The cinematography and pacing are unmatched." })
+  },
+  {
+    id: "cr_arcane",
+    title: "Arcane (Season 2)",
+    category: "TV",
+    releaseYear: "2024",
+    developerOrStudio: "Fortiche · Netflix",
+    metascore: 86,
+    mustBadge: true,
+    summary: "Painterly hand-crafted animation and emotionally devastating character arcs bring Piltover and Zaun's conflict to a breathtaking crescendo.",
+    criticQuotes: new Array(
+      { outlet: "IGN", score: 90, quote: "A visual masterclass in animated storytelling." },
+      { outlet: "Paste Magazine", score: 92, quote: "Every frame looks like a bespoke oil painting in motion." }
+    ),
+    userReviews: new Array({ user: "JinxPowder", score: 9.4, comment: "Fortiche set a bar no other animated series has touched." })
+  },
+  {
+    id: "cr_tlou",
+    title: "The Last of Us (Season 1)",
+    category: "TV",
+    releaseYear: "2023",
+    developerOrStudio: "HBO",
+    metascore: 84,
+    mustBadge: true,
+    summary: "A faithful, emotionally resonant adaptation anchored by Pedro Pascal and Bella Ramsey's chemistry across a ravaged post-pandemic America.",
+    criticQuotes: new Array(
+      { outlet: "Empire", score: 100, quote: "The finest video game adaptation ever brought to television." },
+      { outlet: "Rolling Stone", score: 90, quote: "Episode 3 alone is an all-time television milestone." }
+    ),
+    userReviews: new Array({ user: "Firefly01", score: 9.1, comment: "Captures the exact heart of the game." })
+  },
+
+  /* ================= PRIVACY & PRODUCTIVITY SOFTWARE ================= */
+  {
+    id: "cr_180suite",
+    title: "180 Suite & 180 Browser",
+    category: "Software",
+    releaseYear: "2026",
+    developerOrStudio: "180 Digital, Co.",
+    metascore: 96,
+    mustBadge: true,
+    summary: "A zero-tracking, client-side encrypted productivity and privacy ecosystem uniting Docs, Sheets, Slides, Mail, VPN, and symbolic AI in one fast workspace.",
+    criticQuotes: new Array(
+      { outlet: "OpenSource Weekly", score: 96, quote: "Proves flagship productivity software doesn't need telemetry or subscriptions." },
+      { outlet: "Privacy Ledger", score: 96, quote: "Clean architecture with instant local math and encrypted vaults." }
+    ),
+    userReviews: new Array({ user: "SeanW180", score: 9.9, comment: "100% free forever with zero ads or tracking." })
   }
 );
 
 var hubState = {
-  theme: "theme-dark",
+  theme: "theme-light",
   account: null,
+  hiddenWidgets: new Array(),
   detectedCity: "",
   weatherCondition: "sunny",
   weatherTempF: null,
@@ -350,7 +540,7 @@ var hubState = {
       subject: "Project Hailmary — Official Release Milestone",
       date: "Today, 8:00 AM",
       cipher: "PGP-AES256-GCM:4d19b0c8e31f77a1",
-      body: "All 16 apps, cross-app bridges, PiP mini-dock multitasking, and the 18-title Metacritic-grade 180 Critics database are ready for launch."
+      body: "All 16 apps, cross-app bridges, PiP mini-dock multitasking, and the 30-title Metacritic-grade 180 Critics database (featuring 180 Dev's Picks: All 3D Legend of Zelda Games) are live."
     }
   ),
   driveFiles: new Array(
@@ -358,7 +548,7 @@ var hubState = {
     { id: "drv_2", name: "Q1-Benchmarks.csv", size: "9 KB", type: "CSV Sheet", content: "Metric,Score\nPrivacy,100\nSpeed,98\nCost,0" }
   ),
   docTitle: "Project Hailmary Launch Plan",
-  docHtml: "<h1>180 — Project Hailmary</h1><p>Welcome to <strong>180 Docs</strong>. Format headings, bold/italic text, lists, or click <strong>Send to Mail</strong> to transmit this document directly through <strong>180 Mail</strong>.</p>",
+  docHtml: "<h1>180 — Project Hailmary</h1><p>Welcome to <strong>180 Docs</strong>. Format headings, bold/italic text, lists, or click <strong>Send to 180 Mail</strong> to transmit this document directly through <strong>180 Mail</strong>.</p>",
   sheetCells: {
     A1: "Department", B1: "Q1", C1: "Q2", D1: "Total",
     A2: "Core Infra", B2: "140", C2: "165", D2: "=B2+C2",
@@ -390,9 +580,9 @@ var hubState = {
     { title: "Dune: Part Two (2024)", status: "Watched", rating: "9.4/10" },
     { title: "Spider-Man: Beyond the Spider-Verse", status: "Plan to Watch", rating: "—" }
   ),
-  criticTab: "All",
+  criticTab: "DevPicks",
   criticSort: "metascore",
-  selectedCriticId: "cr_elden",
+  selectedCriticId: "cr_oot",
   criticCatalog: DEFAULT_CRITICS_CATALOG.slice(),
   vpnConnected: false,
   vpnServer: "New York, US (Free-01 · 18% Load)",
@@ -401,14 +591,22 @@ var hubState = {
 };
 
 try {
-  var rawSaved = localStorage.getItem(HUB_STORAGE_KEY);
+  var rawSaved = localStorage.getItem(HUB_STORAGE_KEY) || localStorage.getItem("180_project_hailmary_v2") || localStorage.getItem("180_project_hailmary_v1");
   if (rawSaved) {
     var parsed = JSON.parse(rawSaved);
     if (parsed && parsed.account && parsed.account.email) {
+      var savedCatalog = Array.isArray(parsed.criticCatalog) ? parsed.criticCatalog : new Array();
       Object.assign(hubState, parsed);
-      if (!Array.isArray(hubState.criticCatalog) || hubState.criticCatalog.length < 10) {
-        hubState.criticCatalog = DEFAULT_CRITICS_CATALOG.slice();
-      }
+      var existingIds = new Set(savedCatalog.map(function(x) { return x.id; }));
+      var mergedCatalog = savedCatalog.map(function(existing) {
+        var defMatch = DEFAULT_CRITICS_CATALOG.find(function(d) { return d.id === existing.id; });
+        if (defMatch && defMatch.devPick) existing.devPick = true;
+        return existing;
+      });
+      DEFAULT_CRITICS_CATALOG.forEach(function(defItem) {
+        if (!existingIds.has(defItem.id)) mergedCatalog.push(defItem);
+      });
+      hubState.criticCatalog = mergedCatalog;
     }
   }
 } catch (e) {}
@@ -452,8 +650,38 @@ async function getJsonFast(url, timeoutMs) {
 }
 
 /* =========================================================
-   1. UNIFIED 180 ACCOUNT SIGN-IN, SYNC & .180 VAULT BACKUP
+   1. PERSISTENT WIDGET REMOVAL / RESTORE + UNIFIED 180 ACCOUNT
    ========================================================= */
+function syncWidgetVisibility() {
+  var hiddenList = Array.isArray(hubState.hiddenWidgets) ? hubState.hiddenWidgets : new Array();
+  new Array("widgetClockCard", "widgetNoteCard").forEach(function(wId) {
+    var el = document.getElementById(wId);
+    if (el) el.hidden = hiddenList.indexOf(wId) !== -1;
+  });
+}
+
+document.querySelectorAll("[data-close-widget]").forEach(function(btn) {
+  btn.onclick = function() {
+    var wId = btn.getAttribute("data-close-widget");
+    var el = document.getElementById(wId);
+    if (el) el.hidden = true;
+    if (hubState.hiddenWidgets.indexOf(wId) === -1) hubState.hiddenWidgets.push(wId);
+    saveHubState();
+  };
+});
+
+document.querySelectorAll("[data-restore-widget]").forEach(function(btn) {
+  btn.onclick = function() {
+    var wId = btn.getAttribute("data-restore-widget");
+    var el = document.getElementById(wId);
+    if (el) el.hidden = false;
+    hubState.hiddenWidgets = hubState.hiddenWidgets.filter(function(x) { return x !== wId; });
+    saveHubState();
+    var pop = document.getElementById("addWidgetPopover");
+    if (pop) pop.hidden = true;
+  };
+});
+
 function syncAccountUI() {
   var chipBtn = document.getElementById("accountChipBtn");
   var avatarEl = document.getElementById("accountAvatarBadge");
@@ -463,6 +691,7 @@ function syncAccountUI() {
 
   if (chipBtn) chipBtn.classList.toggle("is-signed-in", signedIn);
   if (avatarEl) {
+    avatarEl.hidden = !signedIn;
     avatarEl.textContent = signedIn ? hubState.account.name.slice(0, 2).toUpperCase() : "180";
   }
   if (labelEl) {
@@ -471,9 +700,10 @@ function syncAccountUI() {
   if (bannerEl) {
     bannerEl.textContent = signedIn
       ? ("Signed in as " + hubState.account.email + " · Auto-Saving Locally")
-      : "Guest Session · Sign in to sync & save all 16 apps";
-    bannerEl.style.color = signedIn ? "var(--live-green)" : "var(--text-muted)";
+      : "180 Digital, Co. · Project Hailmary · Sign in to sync locally";
+    bannerEl.style.color = signedIn ? "#059669" : "var(--text-muted)";
   }
+  syncWidgetVisibility();
   updateClockAndGreeting();
 }
 
@@ -514,7 +744,8 @@ function exportDot180Backup() {
       calendarEvents: hubState.calendarEvents,
       vaultPasswords: hubState.vaultPasswords,
       watchlist: hubState.watchlist,
-      criticCatalog: hubState.criticCatalog
+      criticCatalog: hubState.criticCatalog,
+      hiddenWidgets: hubState.hiddenWidgets
     }
   };
   var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
@@ -534,21 +765,16 @@ function ensurePngBookmarkFavicon() {
     c.height = 64;
     var ctx = c.getContext("2d");
     if (!ctx) return;
-    ctx.fillStyle = "#6d4aff";
+    ctx.fillStyle = "#0ea5e9";
     ctx.beginPath();
     if (ctx.roundRect) ctx.roundRect(0, 0, 64, 64, 16);
     else ctx.rect(0, 0, 64, 64);
     ctx.fill();
-    ctx.strokeStyle = "#ffffff";
-    ctx.lineWidth = 6.5;
-    ctx.lineCap = "round";
-    ctx.beginPath();
-    ctx.arc(32, 42, 19, Math.PI, 0, false);
-    ctx.stroke();
     ctx.fillStyle = "#ffffff";
-    ctx.beginPath();
-    ctx.arc(32, 42, 5, 0, Math.PI * 2);
-    ctx.fill();
+    ctx.font = "bold 24px -apple-system, BlinkMacSystemFont, sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("180", 32, 33);
     var pngLink = document.getElementById("dynamicFaviconPng");
     if (pngLink) pngLink.href = c.toDataURL("image/png");
   } catch (e) {}
@@ -558,11 +784,11 @@ ensurePngBookmarkFavicon();
 function getFallbackCity() {
   try {
     var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    if (!tz || tz.indexOf("/") === -1) return "Queens, NY";
+    if (!tz || tz.indexOf("/") === -1) return "New York, NY";
     var city = tz.split("/").pop().replace(/_/g, " ");
-    return city === "New York" ? "Queens, NY" : city;
+    return city === "New York" ? "New York, NY" : city;
   } catch (e) {
-    return "Queens, NY";
+    return "New York, NY";
   }
 }
 
@@ -578,22 +804,19 @@ function updateClockAndGreeting() {
 
   var cEl = document.getElementById("locationClockPill");
   if (cEl) {
-    var timeStr = now.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
-    var cityStr = hubState.detectedCity || getFallbackCity();
-    cEl.textContent = cityStr + " · " + timeStr;
+    cEl.textContent = now.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
   }
 }
 setInterval(updateClockAndGreeting, 1000);
 
 function applyThemeAndWeather() {
   document.body.classList.remove("theme-light", "theme-dark");
-  document.body.classList.add(hubState.theme || "theme-dark");
+  document.body.classList.add(hubState.theme || "theme-light");
 
   var wPill = document.getElementById("weatherStatusPill");
   if (wPill) {
-    var tempText = hubState.weatherTempF !== null ? (hubState.weatherTempF + "°F ") : "";
-    var labelMap = { sunny: "Clear", rain: "Rain", snow: "Snow", cloudy: "Cloudy" };
-    wPill.textContent = tempText + (labelMap[hubState.weatherCondition] || "Clear");
+    var tempText = hubState.weatherTempF !== null ? (hubState.weatherTempF + "°F") : "--°F";
+    wPill.textContent = tempText;
   }
   syncAccountUI();
 }
@@ -608,14 +831,14 @@ function initParticles() {
   weatherCanvas.height = window.innerHeight;
   particles = new Array();
   var cond = hubState.weatherCondition;
-  var count = cond === "rain" ? 75 : (cond === "snow" ? 50 : 18);
+  var count = cond === "rain" ? 55 : (cond === "snow" ? 38 : 12);
   for (var i = 0; i < count; i++) {
     particles.push({
       x: Math.random() * weatherCanvas.width,
       y: Math.random() * weatherCanvas.height,
-      r: cond === "snow" ? (Math.random() * 2 + 1) : (Math.random() * 1.4 + 0.5),
-      vy: cond === "rain" ? (Math.random() * 6 + 7) : (cond === "snow" ? (Math.random() * 1.1 + 0.4) : (Math.random() * 0.25 + 0.05)),
-      vx: cond === "rain" ? -1.1 : (Math.random() * 0.3 - 0.15)
+      r: cond === "snow" ? (Math.random() * 2 + 1) : (Math.random() * 1.3 + 0.5),
+      vy: cond === "rain" ? (Math.random() * 5 + 6) : (cond === "snow" ? (Math.random() * 1 + 0.4) : (Math.random() * 0.2 + 0.05)),
+      vx: cond === "rain" ? -1 : (Math.random() * 0.25 - 0.12)
     });
   }
 }
@@ -625,9 +848,9 @@ function animateWeatherSky() {
     wCtx.clearRect(0, 0, weatherCanvas.width, weatherCanvas.height);
     var cond = hubState.weatherCondition;
     var isLight = document.body.classList.contains("theme-light");
-    wCtx.fillStyle = isLight ? "rgba(109, 74, 255, 0.18)" : "rgba(255, 255, 255, 0.18)";
-    wCtx.strokeStyle = isLight ? "rgba(109, 74, 255, 0.2)" : "rgba(167, 139, 250, 0.2)";
-    wCtx.lineWidth = 1.1;
+    wCtx.fillStyle = isLight ? "rgba(14, 165, 233, 0.2)" : "rgba(255, 255, 255, 0.14)";
+    wCtx.strokeStyle = isLight ? "rgba(14, 165, 233, 0.22)" : "rgba(14, 165, 233, 0.18)";
+    wCtx.lineWidth = 1;
 
     for (var i = 0; i < particles.length; i++) {
       var p = particles[i];
@@ -640,7 +863,7 @@ function animateWeatherSky() {
       if (cond === "rain") {
         wCtx.beginPath();
         wCtx.moveTo(p.x, p.y);
-        wCtx.lineTo(p.x + p.vx * 2, p.y + 11);
+        wCtx.lineTo(p.x + p.vx * 2, p.y + 10);
         wCtx.stroke();
       } else {
         wCtx.beginPath();
@@ -693,16 +916,16 @@ async function initLocationAndWeather() {
       async function() {
         var ip = await getJsonFast(u(["ipapi", "co"], ["json"]), 3000);
         if (ip && ip.latitude && ip.longitude) {
-          var lbl = ip.city ? (ip.region_code ? (ip.city + ", " + ip.region_code) : ip.city) : "Queens, NY";
+          var lbl = ip.city ? (ip.region_code ? (ip.city + ", " + ip.region_code) : ip.city) : "New York, NY";
           loadWeatherForCoords(ip.latitude, ip.longitude, lbl);
         } else {
-          loadWeatherForCoords("40.7282", "-73.7949", "Queens, NY");
+          loadWeatherForCoords("40.7128", "-74.0060", "New York, NY");
         }
       },
       { timeout: 3500 }
     );
   } else {
-    loadWeatherForCoords("40.7282", "-73.7949", "Queens, NY");
+    loadWeatherForCoords("40.7128", "-74.0060", "New York, NY");
   }
 }
 
@@ -766,7 +989,7 @@ function toggleAmbientMusic() {
 
 var APP_DIRECTORY_CATALOG = new Array(
   { key: "ai", badge: "AI", title: "180 AI (Project Helix)", desc: "Symbolic calculus, PokéAPI & search grounding" },
-  { key: "critics", badge: "CR", title: "180 Critics (Metascore + User)", desc: "18+ Games, Movies, TV & Software reviews" },
+  { key: "critics", badge: "CR", title: "180 Critics (★ Dev's Picks: All 3D Zelda)", desc: "30+ Games, Movies, TV & Software reviews" },
   { key: "mail", badge: "M", title: "180 Mail", desc: "Proton-style encrypted email client & composer" },
   { key: "drive", badge: "DR", title: "180 Drive", desc: "Zero-knowledge encrypted file vault" },
   { key: "docs", badge: "D", title: "180 Docs", desc: "Word-style rich document editor & Send to Mail" },
@@ -811,7 +1034,7 @@ function renderSpotlightResults(queryText) {
     aiBtn.className = "spot-item";
     aiBtn.innerHTML =
       '<div style="display:flex;align-items:center;gap:10px;">' +
-        '<span class="row-icon accent" style="width:28px;height:28px;">AI</span>' +
+        '<span class="tile-badge accent" style="width:28px;height:28px;">AI</span>' +
         '<div><div style="font-weight:600;font-size:13px;">Ask 180 AI: "' + escapeHtml(q) + '"</div><div style="font-size:11.5px;color:var(--text-secondary);">Instant math, PokéAPI &amp; search synthesis</div></div>' +
       '</div><kbd>↵</kbd>';
     aiBtn.onclick = function() {
@@ -828,7 +1051,7 @@ function renderSpotlightResults(queryText) {
     btn.className = "spot-item";
     btn.innerHTML =
       '<div style="display:flex;align-items:center;gap:10px;">' +
-        '<span class="row-icon" style="width:28px;height:28px;">' + escapeHtml(app.badge) + '</span>' +
+        '<span class="tile-badge" style="width:28px;height:28px;">' + escapeHtml(app.badge) + '</span>' +
         '<div><div style="font-weight:600;font-size:13px;">' + escapeHtml(app.title) + '</div><div style="font-size:11.5px;color:var(--text-secondary);">' + escapeHtml(app.desc) + '</div></div>' +
       '</div><kbd>App</kbd>';
     btn.onclick = function() {
@@ -840,12 +1063,12 @@ function renderSpotlightResults(queryText) {
 
   if (qLow) {
     hubState.criticCatalog.forEach(function(cr) {
-      if (cr.title.toLowerCase().indexOf(qLow) === -1 && cr.developerOrStudio.toLowerCase().indexOf(qLow) === -1) return;
+      if (cr.title.toLowerCase().indexOf(qLow) === -1 && cr.developerOrStudio.toLowerCase().indexOf(qLow) === -1 && !(cr.devPick && "dev pick zelda".indexOf(qLow) !== -1)) return;
       var cBtn = document.createElement("button");
       cBtn.type = "button";
       cBtn.className = "spot-item";
-      cBtn.innerHTML = '<div style="font-size:12.5px;"><strong>180 Critics:</strong> ' + escapeHtml(cr.title) + ' (Metascore: ' + cr.metascore + ')</div><kbd>' + escapeHtml(cr.category) + '</kbd>';
-      cBtn.onclick = function() { closeSpotlight(); hubState.selectedCriticId = cr.id; openPrototypeApp("critics"); };
+      cBtn.innerHTML = '<div style="font-size:12.5px;"><strong>180 Critics:</strong> ' + escapeHtml(cr.title) + ' (Metascore: ' + cr.metascore + ')' + (cr.devPick ? ' ★ Dev\'s Pick' : '') + '</div><kbd>' + escapeHtml(cr.category) + '</kbd>';
+      cBtn.onclick = function() { closeSpotlight(); hubState.selectedCriticId = cr.id; hubState.criticTab = "All"; openPrototypeApp("critics"); };
       resEl.appendChild(cBtn);
     });
     hubState.driveFiles.forEach(function(f) {
@@ -1135,7 +1358,7 @@ async function runUnifiedSearchAndAi(queryText, mode) {
 
   var webHtml = data.webResults.map(function(w) {
     return '<a href="' + escapeHtml(w.url) + '" target="_blank" rel="noopener" class="app-row" style="display:block;">' +
-      '<div class="row-title" style="color:#a78bfa;">' + escapeHtml(w.title) + '</div>' +
+      '<div class="row-title" style="color:var(--accent-sky);">' + escapeHtml(w.title) + '</div>' +
       '<div class="row-desc" style="white-space:normal;margin-top:4px;">' + escapeHtml(w.snippet) + '</div>' +
     '</a>';
   }).join("");
@@ -1182,7 +1405,7 @@ function configureAppCopilot(appKey) {
   if (!chipsEl) return;
 
   var presets = {
-    critics: new Array("Compare Elden Ring vs Baldur's Gate 3", "Top 95+ Metascore games", "Recommend a sci-fi movie"),
+    critics: new Array("Compare Ocarina of Time vs Breath of the Wild", "Top 95+ Metascore games", "Recommend a sci-fi movie"),
     docs: new Array("Draft an executive summary", "Add 3 key bullet points", "Write a privacy conclusion"),
     sheets: new Array("Explain =SUM(B2:B4)", "Calculate 15% growth on 355", "stats 140, 95, 120"),
     slides: new Array("Create a launch milestone slide", "Write speaker notes", "Summarize key advantages"),
@@ -1215,7 +1438,7 @@ function renderCopilotFeed() {
       ? '<button type="button" class="btn-primary copilot-insert-btn" data-idx="' + idx + '" style="height:24px;font-size:11px;margin-top:6px;">Insert into Workspace</button>'
       : "";
     return '<div class="copilot-msg">' +
-      '<div style="font-size:11px;font-weight:700;color:#a78bfa;margin-bottom:3px;">You: ' + escapeHtml(item.q) + '</div>' +
+      '<div style="font-size:11px;font-weight:700;color:var(--accent-sky);margin-bottom:3px;">You: ' + escapeHtml(item.q) + '</div>' +
       '<div style="font-weight:700;margin-bottom:2px;">' + escapeHtml(item.title) + '</div>' +
       '<div style="color:var(--text-secondary);">' + escapeHtml(item.answer) + '</div>' +
       insertHtml +
@@ -1275,7 +1498,7 @@ async function runCopilotPrompt(qText) {
 function renderProtoAi(body) {
   body.innerHTML =
     '<form id="modalAiForm" style="display:flex;gap:8px;">' +
-      '<input type="text" id="modalAiInp" placeholder="Ask 180 AI (e.g. 5!, derivative of 3x^3 - 4x + 5, Flareon vs Ninetales)..." style="flex:1;padding:9px 12px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13.5px;outline:none;" required />' +
+      '<input type="text" id="modalAiInp" placeholder="Ask 180 AI (e.g. 5!, derivative of 3x^3 - 4x + 5, Flareon vs Ninetales)..." style="flex:1;padding:9px 12px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13.5px;outline:none;" required />' +
       '<button type="submit" class="btn-primary" style="height:38px;">Run</button>' +
     '</form>' +
     '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
@@ -1283,7 +1506,7 @@ function renderProtoAi(body) {
       '<button type="button" class="ribbon-btn ai-quick-chip" data-q="derivative of 3x^3 - 4x + 5">d/dx (3x³ − 4x + 5)</button>' +
       '<button type="button" class="ribbon-btn ai-quick-chip" data-q="integrate x^2 from 0 to 3">∫ x² dx [0, 3]</button>' +
       '<button type="button" class="ribbon-btn ai-quick-chip" data-q="Flareon vs Ninetales">Flareon vs Ninetales</button>' +
-      '<a href="https://github.io" target="_blank" rel="noopener" class="ribbon-btn" style="text-decoration:none;">Open Full 180 AI App &rarr;</a>' +
+      '<a href="https://github.io" target="_blank" rel="noopener" class="ribbon-btn" style="text-decoration:none;display:inline-flex;align-items:center;">Open Full 180 AI App &rarr;</a>' +
     '</div>' +
     '<div id="modalAiFeed" style="display:flex;flex-direction:column;gap:10px;"></div>';
 
@@ -1296,7 +1519,7 @@ function renderProtoAi(body) {
     }
     feed.innerHTML = hubState.aiHistory.map(function(item) {
       return '<div style="padding:12px 14px;border-radius:10px;background:var(--surface-row);border:1px solid var(--border-hairline);">' +
-        '<div style="font-size:11.5px;font-weight:700;color:#a78bfa;margin-bottom:4px;">' + escapeHtml(item.q) + '</div>' +
+        '<div style="font-size:11.5px;font-weight:700;color:var(--accent-sky);margin-bottom:4px;">' + escapeHtml(item.q) + '</div>' +
         '<div style="font-size:15px;font-weight:700;margin-bottom:4px;">' + escapeHtml(item.title) + '</div>' +
         '<div style="font-size:13px;line-height:1.55;color:var(--text-secondary);">' + escapeHtml(item.summary) + '</div>' +
       '</div>';
@@ -1327,7 +1550,7 @@ function renderProtoAi(body) {
 }
 
 /* =========================================================
-   METACRITIC-GRADE 180 CRITICS ENGINE (18+ TITLES + WATCHLIST BRIDGE)
+   METACRITIC-GRADE 180 CRITICS ENGINE (30 TITLES + 3D ZELDA DEV'S PICKS)
    ========================================================= */
 function getMetascoreTier(score) {
   var s = Number(score) || 0;
@@ -1352,12 +1575,14 @@ function computeAverageUserScore(item) {
 }
 
 function renderProtoCritics(body) {
-  var categories = new Array("All", "Games", "Movies", "TV", "Software");
+  var categories = new Array("All", "DevPicks", "Games", "Movies", "TV", "Software");
   var searchFilter = "";
 
   function drawCriticsWorkspace() {
     var filtered = hubState.criticCatalog.filter(function(item) {
-      var catOk = hubState.criticTab === "All" || item.category === hubState.criticTab;
+      var catOk = hubState.criticTab === "All"
+        ? true
+        : (hubState.criticTab === "DevPicks" ? Boolean(item.devPick) : item.category === hubState.criticTab);
       var qOk = !searchFilter ||
         item.title.toLowerCase().indexOf(searchFilter) !== -1 ||
         item.developerOrStudio.toLowerCase().indexOf(searchFilter) !== -1 ||
@@ -1377,9 +1602,16 @@ function renderProtoCritics(body) {
     if (activeItem) hubState.selectedCriticId = activeItem.id;
 
     var tabsHtml = categories.map(function(cat) {
-      var activeCls = hubState.criticTab === cat ? "background:var(--accent-violet);color:#fff;border-color:var(--accent-violet);" : "";
-      var count = cat === "All" ? hubState.criticCatalog.length : hubState.criticCatalog.filter(function(c) { return c.category === cat; }).length;
-      return '<button type="button" class="ribbon-btn cr-tab-btn" data-cat="' + cat + '" style="' + activeCls + '">' + cat + ' (' + count + ')</button>';
+      var isDevTab = cat === "DevPicks";
+      var isAct = hubState.criticTab === cat;
+      var activeCls = isAct
+        ? (isDevTab ? "background:#f59e0b;color:#1c1102;border-color:#f59e0b;" : "background:var(--accent-sky);color:#fff;border-color:var(--accent-sky);")
+        : (isDevTab ? "color:#d97706;border-color:rgba(245,158,11,0.45);" : "");
+      var count = cat === "All"
+        ? hubState.criticCatalog.length
+        : (isDevTab ? hubState.criticCatalog.filter(function(c) { return Boolean(c.devPick); }).length : hubState.criticCatalog.filter(function(c) { return c.category === cat; }).length);
+      var label = isDevTab ? "★ Dev's Picks" : cat;
+      return '<button type="button" class="ribbon-btn cr-tab-btn" data-cat="' + cat + '" style="' + activeCls + '">' + label + ' (' + count + ')</button>';
     }).join("");
 
     var catalogRowsHtml = filtered.map(function(item) {
@@ -1387,10 +1619,11 @@ function renderProtoCritics(body) {
       var uAvg = computeAverageUserScore(item);
       var uTier = getUserScoreTier(uAvg);
       var isSel = activeItem && item.id === activeItem.id;
-      return '<button type="button" class="cr-list-card" data-id="' + escapeHtml(item.id) + '" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:' + (isSel ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (isSel ? "var(--border-focus)" : "var(--border-hairline)") + ';text-align:left;">' +
+      var devTag = item.devPick ? ' · <strong style="color:#d97706;">★ DEV\'S PICK</strong>' : (item.mustBadge ? ' · <strong style="color:#059669;">MUST-EXPERIENCE</strong>' : '');
+      return '<button type="button" class="cr-list-card" data-id="' + escapeHtml(item.id) + '" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:' + (isSel ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (isSel ? "var(--accent-sky)" : "var(--border-hairline)") + ';text-align:left;">' +
         '<div style="min-width:0;flex:1;">' +
           '<div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(item.title) + '</div>' +
-          '<div style="font-size:11px;color:var(--text-secondary);margin-top:2px;">' + escapeHtml(item.category) + ' · ' + escapeHtml(item.releaseYear) + (item.mustBadge ? ' · <strong style="color:#00ce7a;">MUST-EXPERIENCE</strong>' : '') + '</div>' +
+          '<div style="font-size:11px;color:var(--text-secondary);margin-top:2px;">' + escapeHtml(item.category) + ' · ' + escapeHtml(item.releaseYear) + devTag + '</div>' +
         '</div>' +
         '<div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">' +
           '<span title="Metascore" style="width:32px;height:32px;border-radius:6px;background:' + mTier.bg + ';color:' + mTier.fg + ';font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;">' + item.metascore + '</span>' +
@@ -1409,8 +1642,12 @@ function renderProtoCritics(body) {
       var negCount = activeItem.criticQuotes.filter(function(q) { return q.score < 50; }).length;
       var totalCritics = Math.max(1, activeItem.criticQuotes.length);
 
+      var devSealHtml = activeItem.devPick
+        ? '<span style="padding:3px 8px;border-radius:5px;background:rgba(245,158,11,0.16);border:1px solid rgba(245,158,11,0.45);color:#d97706;font-size:10.5px;font-weight:800;letter-spacing:0.04em;">★ 180 DEV\'S PICK · 3D ZELDA COLLECTION</span>'
+        : "";
+
       var mustSealHtml = activeItem.mustBadge
-        ? '<span style="padding:3px 8px;border-radius:5px;background:rgba(0,206,122,0.15);border:1px solid rgba(0,206,122,0.4);color:#00ce7a;font-size:10.5px;font-weight:800;letter-spacing:0.04em;">★ 180 MUST-EXPERIENCE</span>'
+        ? '<span style="padding:3px 8px;border-radius:5px;background:rgba(0,206,122,0.14);border:1px solid rgba(0,206,122,0.4);color:#059669;font-size:10.5px;font-weight:800;letter-spacing:0.04em;">★ 180 MUST-EXPERIENCE</span>'
         : "";
 
       var watchlistBtnHtml = (activeItem.category === "Movies" || activeItem.category === "TV")
@@ -1446,10 +1683,10 @@ function renderProtoCritics(body) {
           '<div style="padding:14px 16px;border-radius:12px;background:var(--surface-row);border:1px solid var(--border-hairline);">' +
             '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px;">' +
               '<div>' +
-                '<div style="font-size:11px;font-weight:700;color:#a78bfa;text-transform:uppercase;letter-spacing:0.04em;">' + escapeHtml(activeItem.category) + ' · ' + escapeHtml(activeItem.releaseYear) + ' · ' + escapeHtml(activeItem.developerOrStudio) + '</div>' +
+                '<div style="font-size:11px;font-weight:700;color:var(--accent-sky);text-transform:uppercase;letter-spacing:0.04em;">' + escapeHtml(activeItem.category) + ' · ' + escapeHtml(activeItem.releaseYear) + ' · ' + escapeHtml(activeItem.developerOrStudio) + '</div>' +
                 '<h3 style="margin:3px 0 0;font-size:19px;font-weight:800;">' + escapeHtml(activeItem.title) + '</h3>' +
               '</div>' +
-              '<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">' + watchlistBtnHtml + mustSealHtml + '</div>' +
+              '<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">' + watchlistBtnHtml + devSealHtml + mustSealHtml + '</div>' +
             '</div>' +
             '<p style="margin:0 0 12px;font-size:12.5px;line-height:1.55;color:var(--text-secondary);">' + escapeHtml(activeItem.summary) + '</p>' +
 
@@ -1458,7 +1695,7 @@ function renderProtoCritics(body) {
                 '<div style="width:48px;height:48px;border-radius:9px;background:' + metaTier.bg + ';color:' + metaTier.fg + ';font-size:21px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;">' + activeItem.metascore + '</div>' +
                 '<div>' +
                   '<div style="font-size:11px;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Metascore</div>' +
-                  '<div style="font-size:13.5px;font-weight:700;color:' + metaTier.bg + ';">' + metaTier.label + '</div>' +
+                  '<div style="font-size:13.5px;font-weight:700;color:#059669;">' + metaTier.label + '</div>' +
                   '<div style="font-size:11px;color:var(--text-secondary);">Based on ' + activeItem.criticQuotes.length + ' Critic Reviews</div>' +
                 '</div>' +
               '</div>' +
@@ -1467,7 +1704,7 @@ function renderProtoCritics(body) {
                 '<div style="width:48px;height:48px;border-radius:50%;background:' + userTier.bg + ';color:' + userTier.fg + ';font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;">' + userAvg.toFixed(1) + '</div>' +
                 '<div>' +
                   '<div style="font-size:11px;font-weight:700;color:var(--text-muted);text-transform:uppercase;">User Score</div>' +
-                  '<div style="font-size:13.5px;font-weight:700;color:' + userTier.bg + ';">' + userTier.label + '</div>' +
+                  '<div style="font-size:13.5px;font-weight:700;color:#059669;">' + userTier.label + '</div>' +
                   '<div style="font-size:11px;color:var(--text-secondary);">Based on ' + (activeItem.userReviews ? activeItem.userReviews.length : 0) + ' Ratings</div>' +
                 '</div>' +
               '</div>' +
@@ -1477,7 +1714,7 @@ function renderProtoCritics(body) {
               '<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-secondary);margin-bottom:4px;">' +
                 '<span>Positive: ' + posCount + '</span><span>Mixed: ' + mixCount + '</span><span>Negative: ' + negCount + '</span>' +
               '</div>' +
-              '<div style="height:6px;border-radius:999px;overflow:hidden;display:flex;background:rgba(255,255,255,0.08);">' +
+              '<div style="height:6px;border-radius:999px;overflow:hidden;display:flex;background:rgba(148,163,184,0.2);">' +
                 '<div style="width:' + Math.round((posCount / totalCritics) * 100) + '%;background:#00ce7a;"></div>' +
                 '<div style="width:' + Math.round((mixCount / totalCritics) * 100) + '%;background:#ffbd3f;"></div>' +
                 '<div style="width:' + Math.round((negCount / totalCritics) * 100) + '%;background:#ff6874;"></div>' +
@@ -1493,9 +1730,9 @@ function renderProtoCritics(body) {
           '<div style="padding:12px 14px;border-radius:11px;background:var(--surface-row);border:1px solid var(--border-hairline);display:flex;flex-direction:column;gap:8px;">' +
             '<div style="font-size:12px;font-weight:700;">Rate This Title (Updates Live User Score)</div>' +
             '<form id="crUserRateForm" style="display:flex;gap:6px;flex-wrap:wrap;">' +
-              '<input type="text" id="crUserNameInp" value="' + escapeHtml(defaultUser) + '" placeholder="Your name" style="width:120px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-              '<input type="number" id="crUserScoreInp" min="0" max="10" step="0.1" value="9.2" style="width:74px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-              '<input type="text" id="crUserCommentInp" placeholder="Write your user review..." style="flex:1;min-width:160px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+              '<input type="text" id="crUserNameInp" value="' + escapeHtml(defaultUser) + '" placeholder="Your name" style="width:120px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+              '<input type="number" id="crUserScoreInp" min="0" max="10" step="0.1" value="9.5" style="width:74px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+              '<input type="text" id="crUserCommentInp" placeholder="Write your user review..." style="flex:1;min-width:160px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
               '<button type="submit" class="btn-primary" style="height:30px;font-size:12px;">Post Score</button>' +
             '</form>' +
             '<div style="display:flex;flex-direction:column;gap:6px;margin-top:4px;">' + userListHtml + '</div>' +
@@ -1507,8 +1744,8 @@ function renderProtoCritics(body) {
       '<div class="flagship-ribbon" style="justify-content:space-between;">' +
         '<div style="display:flex;gap:5px;flex-wrap:wrap;">' + tabsHtml + '</div>' +
         '<div style="display:flex;gap:6px;align-items:center;">' +
-          '<input type="text" id="crSearchInp" value="' + escapeHtml(searchFilter) + '" placeholder="Filter titles or studios..." style="padding:4px 9px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;width:160px;" />' +
-          '<select id="crSortSel" style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;">' +
+          '<input type="text" id="crSearchInp" value="' + escapeHtml(searchFilter) + '" placeholder="Filter titles or studios..." style="padding:4px 9px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;width:150px;" />' +
+          '<select id="crSortSel" style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;">' +
             '<option value="metascore"' + (hubState.criticSort === "metascore" ? " selected" : "") + '>Sort: Metascore</option>' +
             '<option value="userscore"' + (hubState.criticSort === "userscore" ? " selected" : "") + '>Sort: User Score</option>' +
             '<option value="title"' + (hubState.criticSort === "title" ? " selected" : "") + '>Sort: A–Z</option>' +
@@ -1517,16 +1754,17 @@ function renderProtoCritics(body) {
         '</div>' +
       '</div>' +
 
-      '<form id="crAddTitleForm" hidden style="padding:10px 12px;border-radius:10px;background:var(--surface-row);border:1px solid var(--border-focus);display:flex;gap:6px;flex-wrap:wrap;">' +
-        '<input type="text" id="crNewTitle" placeholder="Title (e.g. Hades II)" style="flex:1;min-width:170px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-        '<select id="crNewCat" style="padding:6px 8px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;"><option>Games</option><option>Movies</option><option>TV</option><option>Software</option></select>' +
-        '<input type="text" id="crNewStudio" placeholder="Studio / Director" style="width:135px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-        '<input type="number" id="crNewMeta" min="0" max="100" value="90" title="Metascore (0-100)" style="width:70px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-        '<input type="text" id="crNewQuote" placeholder="Headline critic summary..." style="flex:1;min-width:180px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+      '<form id="crAddTitleForm" hidden style="padding:10px 12px;border-radius:10px;background:var(--surface-row);border:1px solid var(--accent-sky);display:flex;gap:6px;flex-wrap:wrap;align-items:center;">' +
+        '<input type="text" id="crNewTitle" placeholder="Title (e.g. Hades II)" style="flex:1;min-width:160px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+        '<select id="crNewCat" style="padding:6px 8px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;"><option>Games</option><option>Movies</option><option>TV</option><option>Software</option></select>' +
+        '<input type="text" id="crNewStudio" placeholder="Studio / Director" style="width:130px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+        '<input type="number" id="crNewMeta" min="0" max="100" value="92" title="Metascore (0-100)" style="width:66px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+        '<label style="font-size:11.5px;display:inline-flex;align-items:center;gap:4px;color:#d97706;font-weight:700;"><input type="checkbox" id="crNewDevPick" />★ Dev\'s Pick</label>' +
+        '<input type="text" id="crNewQuote" placeholder="Headline critic summary..." style="flex:1;min-width:170px;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
         '<button type="submit" class="btn-primary" style="height:30px;font-size:12px;">Publish</button>' +
       '</form>' +
 
-      '<div style="display:grid;grid-template-columns:270px 1fr;gap:12px;flex:1;min-height:0;">' +
+      '<div style="display:grid;grid-template-columns:275px 1fr;gap:12px;flex:1;min-height:0;">' +
         '<div style="display:flex;flex-direction:column;gap:6px;overflow-y:auto;padding-right:2px;">' + catalogRowsHtml + '</div>' +
         '<div style="overflow-y:auto;padding-right:2px;">' + detailHtml + '</div>' +
       '</div>';
@@ -1564,12 +1802,14 @@ function renderProtoCritics(body) {
       toggleAdd.onclick = function() { addForm.hidden = !addForm.hidden; };
       addForm.onsubmit = function(e) {
         e.preventDefault();
-        var metaVal = Math.max(0, Math.min(100, parseInt(document.getElementById("crNewMeta").value, 10) || 80));
+        var metaVal = Math.max(0, Math.min(100, parseInt(document.getElementById("crNewMeta").value, 10) || 85));
+        var isDev = document.getElementById("crNewDevPick").checked;
         var newId = "cr_" + Date.now();
         hubState.criticCatalog.unshift({
           id: newId,
           title: document.getElementById("crNewTitle").value.trim(),
           category: document.getElementById("crNewCat").value,
+          devPick: isDev,
           releaseYear: "2026",
           developerOrStudio: document.getElementById("crNewStudio").value.trim(),
           metascore: metaVal,
@@ -1606,7 +1846,7 @@ function renderProtoCritics(body) {
       rateForm.onsubmit = function(e) {
         e.preventDefault();
         var uName = document.getElementById("crUserNameInp").value.trim() || "User";
-        var uScore = Math.max(0, Math.min(10, parseFloat(document.getElementById("crUserScoreInp").value) || 8.0));
+        var uScore = Math.max(0, Math.min(10, parseFloat(document.getElementById("crUserScoreInp").value) || 9.0));
         var uComm = document.getElementById("crUserCommentInp").value.trim();
         if (!Array.isArray(activeItem.userReviews)) activeItem.userReviews = new Array();
         activeItem.userReviews.unshift({ user: uName, score: uScore, comment: uComm });
@@ -1626,7 +1866,7 @@ function renderProtoDocs(body) {
     '<div class="flagship-ribbon" style="justify-content:space-between;">' +
       '<input type="text" id="docTitleInp" value="' + escapeHtml(hubState.docTitle || "Untitled Document") + '" style="font-size:14px;font-weight:700;border:none;outline:none;background:transparent;color:var(--text-primary);min-width:170px;flex:1;" />' +
       '<div style="display:flex;gap:5px;flex-wrap:wrap;">' +
-        '<button type="button" id="docSendMailBridgeBtn" class="ribbon-btn" style="color:#a78bfa;border-color:var(--border-focus);">✉ Send to 180 Mail</button>' +
+        '<button type="button" id="docSendMailBridgeBtn" class="ribbon-btn" style="color:var(--accent-sky);border-color:var(--accent-sky);">✉ Send to 180 Mail</button>' +
         '<button type="button" id="docFindToggleBtn" class="ribbon-btn">Find &amp; Replace</button>' +
         '<button type="button" id="docExportMdBtn" class="ribbon-btn">Export .md</button>' +
         '<button type="button" id="docExportHtmlBtn" class="ribbon-btn">Export .html</button>' +
@@ -1649,8 +1889,8 @@ function renderProtoDocs(body) {
     '</div>' +
 
     '<div id="docFindBar" hidden class="flagship-ribbon">' +
-      '<input type="text" id="docFindInp" placeholder="Find text..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" />' +
-      '<input type="text" id="docReplaceInp" placeholder="Replace with..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" />' +
+      '<input type="text" id="docFindInp" placeholder="Find text..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" />' +
+      '<input type="text" id="docReplaceInp" placeholder="Replace with..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" />' +
       '<button type="button" id="docReplaceAllBtn" class="btn-primary" style="height:26px;font-size:11.5px;">Replace All</button>' +
     '</div>' +
 
@@ -1870,7 +2110,7 @@ function renderProtoSheets(body) {
         var isFormula = String(hubState.sheetCells[cid] || "").startsWith("=");
         tds += '<td style="padding:0;border:1px solid var(--border-hairline);">' +
           '<input type="text" class="sheet-cell-inp" data-cell="' + cid + '" value="' + escapeHtml(displayVal) + '" ' +
-          'style="width:100%;padding:6px 8px;border:none;outline:' + (isSel ? "2px solid var(--accent-violet)" : "none") + ';background:' + (isFormula ? "rgba(109,74,255,0.08)" : "var(--surface-input)") + ';color:var(--text-primary);font-size:12.5px;font-weight:' + (r === 1 || isFormula ? "600" : "400") + ';" />' +
+          'style="width:100%;padding:6px 8px;border:none;outline:' + (isSel ? "2px solid var(--accent-sky)" : "none") + ';background:' + (isFormula ? "var(--accent-tint)" : "var(--surface-input)") + ';color:var(--text-primary);font-size:12.5px;font-weight:' + (r === 1 || isFormula ? "600" : "400") + ';" />' +
         '</td>';
       }
       bodyRows += '<tr><td style="padding:6px 8px;border:1px solid var(--border-hairline);background:var(--surface-row);font-size:11px;font-weight:700;text-align:center;color:var(--text-muted);">' + r + '</td>' + tds + '</tr>';
@@ -1878,10 +2118,10 @@ function renderProtoSheets(body) {
 
     body.innerHTML =
       '<div class="flagship-ribbon">' +
-        '<span id="activeCellBadge" style="padding:3px 8px;border-radius:6px;background:var(--accent-tint);color:#a78bfa;font-weight:700;font-size:12px;">' + selectedCell + '</span>' +
+        '<span id="activeCellBadge" style="padding:3px 8px;border-radius:6px;background:var(--accent-tint);color:var(--accent-sky);font-weight:700;font-size:12px;">' + selectedCell + '</span>' +
         '<span style="font-family:monospace;font-weight:700;color:var(--text-muted);">ƒx</span>' +
-        '<input type="text" id="formulaBarInp" value="' + escapeHtml(hubState.sheetCells[selectedCell] || "") + '" placeholder="Enter value or formula (=SUM(B2:B4), =AVG(B2:B4), =B2*1.1)..." style="flex:1;padding:5px 9px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-family:monospace;font-size:12.5px;" />' +
-        '<button type="button" id="sheetSaveDriveBridgeBtn" class="ribbon-btn" style="color:#a78bfa;border-color:var(--border-focus);">Save to 180 Drive</button>' +
+        '<input type="text" id="formulaBarInp" value="' + escapeHtml(hubState.sheetCells[selectedCell] || "") + '" placeholder="Enter value or formula (=SUM(B2:B4), =AVG(B2:B4), =B2*1.1)..." style="flex:1;padding:5px 9px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-family:monospace;font-size:12.5px;" />' +
+        '<button type="button" id="sheetSaveDriveBridgeBtn" class="ribbon-btn" style="color:var(--accent-sky);border-color:var(--accent-sky);">Save to 180 Drive</button>' +
         '<button type="button" id="sheetExportCsvBtn" class="btn-primary" style="height:28px;font-size:11.5px;">Export .csv</button>' +
         '<button type="button" id="sheetClearBtn" class="ribbon-btn">Clear</button>' +
       '</div>' +
@@ -1972,9 +2212,9 @@ function getSlideThemeStyles(themeName) {
     return "background:linear-gradient(135deg,#18181b 0%,#09090b 100%);color:#fafafa;border:1px solid rgba(255,255,255,0.16);";
   }
   if (themeName === "light") {
-    return "background:linear-gradient(135deg,#ffffff 0%,#eef2ff 100%);color:#0f172a;border:1px solid rgba(15,23,42,0.14);";
+    return "background:linear-gradient(135deg,#ffffff 0%,#e0f2fe 100%);color:#0f172a;border:1px solid rgba(14,165,233,0.3);";
   }
-  return "background:linear-gradient(135deg,rgba(109,74,255,0.28) 0%,#13151d 100%);color:#f4f5f8;border:1px solid rgba(109,74,255,0.45);";
+  return "background:linear-gradient(135deg,#0284c7 0%,#0f172a 100%);color:#f8fafc;border:1px solid rgba(14,165,233,0.45);";
 }
 
 function renderProtoSlides(body) {
@@ -1989,8 +2229,8 @@ function renderProtoSlides(body) {
 
     var stripHtml = hubState.slides.map(function(sl, i) {
       var active = i === idx;
-      return '<button type="button" class="slide-thumb-btn" data-idx="' + i + '" style="width:100%;padding:8px 10px;border-radius:8px;background:' + (active ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (active ? "var(--border-focus)" : "var(--border-hairline)") + ';text-align:left;">' +
-        '<div style="font-size:10.5px;font-weight:700;color:#a78bfa;">Slide ' + (i + 1) + '</div>' +
+      return '<button type="button" class="slide-thumb-btn" data-idx="' + i + '" style="width:100%;padding:8px 10px;border-radius:8px;background:' + (active ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (active ? "var(--accent-sky)" : "var(--border-hairline)") + ';text-align:left;">' +
+        '<div style="font-size:10.5px;font-weight:700;color:var(--accent-sky);">Slide ' + (i + 1) + '</div>' +
         '<div style="font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(sl.title || "Untitled") + '</div>' +
       '</button>';
     }).join("");
@@ -2001,11 +2241,11 @@ function renderProtoSlides(body) {
           '<button type="button" id="addSlideBtn" class="btn-primary" style="height:26px;font-size:11.5px;">+ New Slide</button>' +
           '<button type="button" id="dupSlideBtn" class="ribbon-btn">Duplicate</button>' +
           '<button type="button" id="delSlideBtn" class="ribbon-btn">Delete</button>' +
-          '<select id="slideThemeSel" style="padding:3px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:11.5px;">' +
-            '<option value="violet"' + (hubState.slideTheme === "violet" ? " selected" : "") + '>Theme: Proton Violet</option>' +
+          '<select id="slideThemeSel" style="padding:3px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:11.5px;">' +
+            '<option value="violet"' + (hubState.slideTheme === "violet" ? " selected" : "") + '>Theme: Sky Blue</option>' +
+            '<option value="light"' + (hubState.slideTheme === "light" ? " selected" : "") + '>Theme: Liquid Light</option>' +
             '<option value="emerald"' + (hubState.slideTheme === "emerald" ? " selected" : "") + '>Theme: Emerald</option>' +
             '<option value="obsidian"' + (hubState.slideTheme === "obsidian" ? " selected" : "") + '>Theme: Obsidian</option>' +
-            '<option value="light"' + (hubState.slideTheme === "light" ? " selected" : "") + '>Theme: Crisp Light</option>' +
           '</select>' +
         '</div>' +
         '<button type="button" id="presentSlidesBtn" class="btn-primary" style="height:26px;font-size:11.5px;">▶ Present Fullscreen</button>' +
@@ -2016,11 +2256,11 @@ function renderProtoSlides(body) {
         '<div style="display:flex;flex-direction:column;gap:10px;min-height:0;">' +
           '<div style="flex:1;min-height:220px;padding:32px;border-radius:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;' + themeStyle + '">' +
             '<input type="text" id="slideTitleInp" value="' + escapeHtml(slide.title) + '" style="width:100%;text-align:center;font-size:28px;font-weight:800;border:none;outline:none;background:transparent;color:inherit;margin-bottom:10px;" />' +
-            '<input type="text" id="slideSubInp" value="' + escapeHtml(slide.subtitle) + '" style="width:100%;text-align:center;font-size:15px;border:none;outline:none;background:transparent;color:inherit;opacity:0.82;" />' +
+            '<input type="text" id="slideSubInp" value="' + escapeHtml(slide.subtitle) + '" style="width:100%;text-align:center;font-size:15px;border:none;outline:none;background:transparent;color:inherit;opacity:0.85;" />' +
           '</div>' +
           '<div style="display:flex;flex-direction:column;gap:4px;">' +
             '<label style="font-size:11px;font-weight:700;color:var(--text-muted);">Speaker Notes</label>' +
-            '<input type="text" id="slideNotesInp" value="' + escapeHtml(slide.notes || "") + '" placeholder="Add speaker notes for this slide..." style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" />' +
+            '<input type="text" id="slideNotesInp" value="' + escapeHtml(slide.notes || "") + '" placeholder="Add speaker notes for this slide..." style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" />' +
           '</div>' +
         '</div>' +
       '</div>';
@@ -2122,7 +2362,7 @@ function renderProtoMail(body) {
 
     var listHtml = filtered.map(function(m) {
       var isSel = activeMsg && m.id === activeMsg.id;
-      return '<button type="button" class="mail-row-btn" data-id="' + escapeHtml(m.id) + '" style="width:100%;padding:9px 11px;border-radius:8px;background:' + (isSel ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (isSel ? "var(--border-focus)" : "var(--border-hairline)") + ';text-align:left;">' +
+      return '<button type="button" class="mail-row-btn" data-id="' + escapeHtml(m.id) + '" style="width:100%;padding:9px 11px;border-radius:8px;background:' + (isSel ? "var(--accent-tint)" : "var(--surface-row)") + ';border:1px solid ' + (isSel ? "var(--accent-sky)" : "var(--border-hairline)") + ';text-align:left;">' +
         '<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted);margin-bottom:2px;">' +
           '<span>' + (m.starred ? "★ " : "") + escapeHtml(m.from) + '</span><span>' + escapeHtml(m.date) + '</span>' +
         '</div>' +
@@ -2136,7 +2376,7 @@ function renderProtoMail(body) {
             '<div><div style="font-size:15px;font-weight:700;">' + escapeHtml(activeMsg.subject) + '</div><div style="font-size:11.5px;color:var(--text-secondary);margin-top:2px;">From: ' + escapeHtml(activeMsg.from) + ' · To: ' + escapeHtml(activeMsg.to || userEmail) + '</div></div>' +
             '<button type="button" id="mailStarToggleBtn" class="ribbon-btn">' + (activeMsg.starred ? "★ Starred" : "☆ Star") + '</button>' +
           '</div>' +
-          '<div style="font-family:monospace;font-size:10.5px;color:var(--live-green);padding:4px 8px;border-radius:5px;background:var(--live-tint);">🔒 ' + escapeHtml(activeMsg.cipher || "PGP-AES256-GCM:Verified") + '</div>' +
+          '<div style="font-family:monospace;font-size:10.5px;color:#059669;padding:4px 8px;border-radius:5px;background:rgba(16,185,129,0.12);">🔒 ' + escapeHtml(activeMsg.cipher || "PGP-AES256-GCM:Verified") + '</div>' +
           '<div style="font-size:13.5px;line-height:1.6;color:var(--text-primary);white-space:pre-wrap;">' + escapeHtml(activeMsg.body) + '</div>' +
         '</div>'
       : "";
@@ -2144,19 +2384,19 @@ function renderProtoMail(body) {
     body.innerHTML =
       '<div class="flagship-ribbon" style="justify-content:space-between;">' +
         '<div style="display:flex;gap:5px;">' +
-          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="inbox" style="' + (hubState.mailFolder === "inbox" ? "background:var(--accent-violet);color:#fff;" : "") + '">Inbox</button>' +
-          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="starred" style="' + (hubState.mailFolder === "starred" ? "background:var(--accent-violet);color:#fff;" : "") + '">Starred</button>' +
-          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="sent" style="' + (hubState.mailFolder === "sent" ? "background:var(--accent-violet);color:#fff;" : "") + '">Sent</button>' +
+          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="inbox" style="' + (hubState.mailFolder === "inbox" ? "background:var(--accent-sky);color:#fff;border-color:var(--accent-sky);" : "") + '">Inbox</button>' +
+          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="starred" style="' + (hubState.mailFolder === "starred" ? "background:var(--accent-sky);color:#fff;border-color:var(--accent-sky);" : "") + '">Starred</button>' +
+          '<button type="button" class="ribbon-btn mail-folder-btn" data-folder="sent" style="' + (hubState.mailFolder === "sent" ? "background:var(--accent-sky);color:#fff;border-color:var(--accent-sky);" : "") + '">Sent</button>' +
         '</div>' +
         '<button type="button" id="mailToggleComposeBtn" class="btn-primary" style="height:26px;font-size:11.5px;">+ Compose Encrypted</button>' +
       '</div>' +
 
-      '<form id="mailComposeForm" hidden style="padding:12px;border-radius:10px;background:var(--surface-row);border:1px solid var(--border-focus);display:flex;flex-direction:column;gap:7px;">' +
+      '<form id="mailComposeForm" hidden style="padding:12px;border-radius:10px;background:var(--surface-row);border:1px solid var(--accent-sky);display:flex;flex-direction:column;gap:7px;">' +
         '<div style="display:flex;gap:6px;">' +
-          '<input type="email" id="mailToInp" placeholder="Recipient (e.g. team@180digital.co)" style="flex:1;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-          '<input type="text" id="mailSubjInp" placeholder="Encrypted Subject" style="flex:1;padding:6px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+          '<input type="email" id="mailToInp" placeholder="Recipient (e.g. team@180digital.co)" style="flex:1;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+          '<input type="text" id="mailSubjInp" placeholder="Encrypted Subject" style="flex:1;padding:6px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
         '</div>' +
-        '<textarea id="mailBodyInp" rows="3" placeholder="Write end-to-end encrypted message (or click Ask 180 AI to draft)..." style="padding:7px 9px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-family:inherit;font-size:12.5px;" required></textarea>' +
+        '<textarea id="mailBodyInp" rows="3" placeholder="Write end-to-end encrypted message (or click Ask 180 AI to draft)..." style="padding:7px 9px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-family:inherit;font-size:12.5px;" required></textarea>' +
         '<div style="display:flex;justify-content:flex-end;gap:6px;">' +
           '<button type="submit" class="btn-primary" style="height:28px;font-size:12px;">Encrypt &amp; Send</button>' +
         '</div>' +
@@ -2298,7 +2538,7 @@ function renderProtoDrive(body) {
 }
 
 function renderProtoVpnAndProxy(body) {
-  var statusColor = hubState.vpnConnected ? "var(--live-green)" : "var(--text-muted)";
+  var statusColor = hubState.vpnConnected ? "#059669" : "var(--text-muted)";
   var statusLabel = hubState.vpnConnected ? "Protected · WireGuard ChaCha20 Tunnel Active" : "Unprotected · Tunnel Disconnected";
 
   body.innerHTML =
@@ -2309,7 +2549,7 @@ function renderProtoVpnAndProxy(body) {
         '<div style="font-size:11.5px;color:var(--text-secondary);margin-top:2px;">Protocol: WireGuard · NetShield: ' + (hubState.vpnNetShield ? "Blocking Ads & Trackers" : "Off") + ' · Kill Switch: ' + (hubState.vpnKillSwitch ? "Armed" : "Off") + '</div>' +
       '</div>' +
       '<div style="display:flex;gap:8px;align-items:center;">' +
-        '<select id="vpnServerSel" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;">' +
+        '<select id="vpnServerSel" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;">' +
           '<option' + (hubState.vpnServer.indexOf("New York") !== -1 ? " selected" : "") + '>New York, US (Free-01 · 18% Load)</option>' +
           '<option' + (hubState.vpnServer.indexOf("Zurich") !== -1 ? " selected" : "") + '>Zurich, CH (Secure Core · 12% Load)</option>' +
           '<option' + (hubState.vpnServer.indexOf("Tokyo") !== -1 ? " selected" : "") + '>Tokyo, JP (Free-03 · 24% Load)</option>' +
@@ -2332,7 +2572,7 @@ function renderProtoVpnAndProxy(body) {
     '</div>' +
 
     '<form id="proxyUrlForm" style="display:flex;gap:8px;">' +
-      '<input type="text" id="proxyUrlInp" value="https://wikipedia.org" placeholder="Enter URL to browse inside private relay frame..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
+      '<input type="text" id="proxyUrlInp" value="https://wikipedia.org" placeholder="Enter URL to browse inside private relay frame..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
       '<button type="submit" class="btn-primary" style="height:36px;">Launch Proxy Tab</button>' +
     '</form>' +
     '<iframe id="proxySandboxFrame" src="https://wikipedia.org" sandbox="allow-scripts allow-same-origin allow-forms" style="width:100%;flex:1;min-height:280px;border-radius:10px;border:1px solid var(--border-hairline);background:#ffffff;"></iframe>';
@@ -2397,7 +2637,7 @@ function renderProtoPass(body) {
   body.innerHTML =
     '<div class="flagship-ribbon" style="justify-content:space-between;">' +
       '<div style="display:flex;align-items:center;gap:8px;flex:1;">' +
-        '<input type="text" id="passGenOut" readonly style="flex:1;padding:6px 10px;border-radius:7px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-family:monospace;font-size:13px;" />' +
+        '<input type="text" id="passGenOut" readonly style="flex:1;padding:6px 10px;border-radius:7px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-family:monospace;font-size:13px;" />' +
         '<input type="range" id="passLenRange" min="12" max="32" value="20" title="Password Length" />' +
         '<span id="passLenLbl" style="font-size:11.5px;font-weight:700;">20ch</span>' +
       '</div>' +
@@ -2408,8 +2648,8 @@ function renderProtoPass(body) {
     '</div>' +
 
     '<form id="passSaveForm" style="display:flex;gap:6px;flex-wrap:wrap;">' +
-      '<input type="text" id="passSiteInp" placeholder="Website (e.g. proton.me)" style="flex:1;min-width:140px;padding:7px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" required />' +
-      '<input type="text" id="passUserInp" placeholder="Username / Email" style="flex:1;min-width:140px;padding:7px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" required />' +
+      '<input type="text" id="passSiteInp" placeholder="Website (e.g. proton.me)" style="flex:1;min-width:140px;padding:7px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" required />' +
+      '<input type="text" id="passUserInp" placeholder="Username / Email" style="flex:1;min-width:140px;padding:7px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12.5px;" required />' +
       '<button type="submit" class="btn-primary" style="height:34px;">Save to Vault</button>' +
     '</form>' +
     '<div id="passVaultList" style="display:flex;flex-direction:column;gap:8px;"></div>';
@@ -2432,7 +2672,7 @@ function renderProtoPass(body) {
       return '<div style="padding:10px 12px;border-radius:9px;background:var(--surface-row);border:1px solid var(--border-hairline);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">' +
         '<div><div style="font-weight:700;font-size:13px;">' + escapeHtml(v.site) + '</div><div style="font-size:11.5px;color:var(--text-secondary);">' + escapeHtml(v.username) + ' · <code>' + escapeHtml(v.password) + '</code></div></div>' +
         '<div style="display:flex;align-items:center;gap:8px;">' +
-          '<span title="2FA Authenticator Code (' + secsLeft + 's)" style="padding:3px 8px;border-radius:6px;background:var(--accent-tint);color:#a78bfa;font-family:monospace;font-weight:700;font-size:12px;">2FA: ' + totp + ' (' + secsLeft + 's)</span>' +
+          '<span title="2FA Authenticator Code (' + secsLeft + 's)" style="padding:3px 8px;border-radius:6px;background:var(--accent-tint);color:var(--accent-sky);font-family:monospace;font-weight:700;font-size:12px;">2FA: ' + totp + ' (' + secsLeft + 's)</span>' +
           '<button type="button" class="ribbon-btn copy-pw-btn" data-pw="' + escapeHtml(v.password) + '">Copy PW</button>' +
           '<button type="button" class="ribbon-btn del-pw-btn" data-idx="' + idx + '">&times;</button>' +
         '</div>' +
@@ -2483,13 +2723,13 @@ function renderProtoCalendar(body) {
 
     var cellsHtml = "";
     for (var b = 0; b < firstDay; b++) {
-      cellsHtml += '<div style="min-height:64px;border-radius:7px;background:rgba(255,255,255,0.015);border:1px solid var(--border-hairline);"></div>';
+      cellsHtml += '<div style="min-height:64px;border-radius:7px;background:rgba(148,163,184,0.06);border:1px solid var(--border-hairline);"></div>';
     }
     for (var d = 1; d <= daysInMonth; d++) {
       var iso = yr + "-" + String(mo + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
       var dayEvents = hubState.calendarEvents.filter(function(ev) { return ev.date === iso; });
       var evTags = dayEvents.map(function(ev) {
-        return '<div style="margin-top:3px;padding:2px 5px;border-radius:4px;background:var(--accent-tint);color:#a78bfa;font-size:10px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(ev.title) + '</div>';
+        return '<div style="margin-top:3px;padding:2px 5px;border-radius:4px;background:var(--accent-tint);color:var(--accent-sky);font-size:10px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escapeHtml(ev.title) + '</div>';
       }).join("");
       cellsHtml += '<div style="min-height:64px;padding:5px;border-radius:7px;background:var(--surface-row);border:1px solid var(--border-hairline);">' +
         '<div style="font-size:11px;font-weight:700;color:var(--text-secondary);">' + d + '</div>' + evTags +
@@ -2504,8 +2744,8 @@ function renderProtoCalendar(body) {
           '<button type="button" id="calNextMoBtn" class="ribbon-btn">&rarr;</button>' +
         '</div>' +
         '<form id="calAddForm" style="display:flex;gap:6px;">' +
-          '<input type="date" id="calDateInp" value="' + yr + '-' + String(mo + 1).padStart(2, "0") + '-18" style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
-          '<input type="text" id="calTitleInp" placeholder="New encrypted event..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+          '<input type="date" id="calDateInp" value="' + yr + '-' + String(mo + 1).padStart(2, "0") + '-18" style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
+          '<input type="text" id="calTitleInp" placeholder="New encrypted event..." style="padding:4px 8px;border-radius:6px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:12px;" required />' +
           '<button type="submit" class="btn-primary" style="height:26px;font-size:11.5px;">Add</button>' +
         '</form>' +
       '</div>' +
@@ -2545,10 +2785,10 @@ function renderProtoCalendar(body) {
 function renderProtoMaps(body) {
   body.innerHTML =
     '<form id="mapsForm" style="display:flex;gap:8px;">' +
-      '<input type="text" id="mapsQueryInp" value="Queens, New York" placeholder="Search city, landmark, or address..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
+      '<input type="text" id="mapsQueryInp" value="New York, NY" placeholder="Search city, landmark, or address..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
       '<button type="submit" class="btn-primary" style="height:36px;">Locate</button>' +
     '</form>' +
-    '<div id="mapsCoordLbl" style="font-size:12px;color:var(--text-secondary);">40.7282° N, 73.7949° W · Zero-Tracking OpenStreetMap</div>' +
+    '<div id="mapsCoordLbl" style="font-size:12px;color:var(--text-secondary);">40.7128° N, 74.0060° W · Zero-Tracking OpenStreetMap</div>' +
     '<iframe id="mapsFrame" src="https://openstreetmap.org" style="width:100%;flex:1;min-height:280px;border-radius:10px;border:1px solid var(--border-hairline);"></iframe>';
 
   document.getElementById("mapsForm").onsubmit = async function(e) {
@@ -2566,13 +2806,13 @@ function renderProtoMaps(body) {
 function renderProtoTranslate(body) {
   body.innerHTML =
     '<div style="display:flex;gap:8px;align-items:center;">' +
-      '<select id="trSourceLang" style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13px;"><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option></select>' +
+      '<select id="trSourceLang" style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13px;"><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option></select>' +
       '<button type="button" id="trSwapBtn" class="ribbon-btn">⇄ Swap</button>' +
-      '<select id="trTargetLang" style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13px;"><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option><option value="en">English</option></select>' +
+      '<select id="trTargetLang" style="padding:7px 10px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13px;"><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option><option value="en">English</option></select>' +
       '<button type="button" id="trRunBtn" class="btn-primary" style="height:34px;margin-left:auto;">Translate</button>' +
     '</div>' +
     '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;">' +
-      '<textarea id="trInputTxt" rows="6" placeholder="Type text to translate..." style="padding:12px;border-radius:10px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-family:inherit;font-size:13.5px;resize:none;">Privacy is a fundamental human right.</textarea>' +
+      '<textarea id="trInputTxt" rows="6" placeholder="Type text to translate..." style="padding:12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-family:inherit;font-size:13.5px;resize:none;">Privacy is a fundamental human right.</textarea>' +
       '<textarea id="trOutputTxt" rows="6" readonly placeholder="Translation appears here..." style="padding:12px;border-radius:10px;border:1px solid var(--border-hairline);background:var(--surface-row);color:var(--text-primary);font-family:inherit;font-size:13.5px;resize:none;"></textarea>' +
     '</div>';
 
@@ -2605,7 +2845,7 @@ function renderProtoVids(body) {
 function renderProtoMovies(body) {
   body.innerHTML =
     '<form id="movieAddForm" style="display:flex;gap:8px;">' +
-      '<input type="text" id="movieTitleInp" placeholder="Add a movie or series to your watchlist..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-hairline);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
+      '<input type="text" id="movieTitleInp" placeholder="Add a movie or series to your watchlist..." style="flex:1;padding:8px 11px;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13px;" required />' +
       '<button type="submit" class="btn-primary" style="height:36px;">Add</button>' +
     '</form>' +
     '<div id="movieListWrap" style="display:flex;flex-direction:column;gap:8px;"></div>';
@@ -2662,7 +2902,7 @@ var HAILMARY_CODENAMES = new Array(
   {
     name: "Project Hailmary",
     status: "Current · Official Launch Milestone (Dec 18)",
-    notes: "Unified 180 Account local sync, .180 encrypted backups, 18-title Metacritic-grade 180 Critics, cross-app bridges, PiP mini-dock, and embedded Ask 180 AI Copilot."
+    notes: "Liquid Glass desktop canvas, removable widgets, unified 180 Account local sync, .180 encrypted backups, 30-title Metacritic-grade 180 Critics with 3D Zelda Dev's Picks, cross-app bridges, PiP mini-dock, and embedded Ask 180 AI Copilot."
   },
   {
     name: "Project Mercury",
@@ -2688,7 +2928,7 @@ function renderCodenamesModal() {
     return '<div style="padding:10px 12px;border-radius:9px;background:var(--surface-row);border:1px solid var(--border-hairline);">' +
       '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">' +
         '<strong style="font-size:13px;">' + escapeHtml(c.name) + '</strong>' +
-        '<span style="font-size:11px;color:#a78bfa;font-weight:700;">' + escapeHtml(c.status) + '</span>' +
+        '<span style="font-size:11px;color:var(--accent-sky);font-weight:700;">' + escapeHtml(c.status) + '</span>' +
       '</div>' +
       '<div style="font-size:12px;line-height:1.45;color:var(--text-secondary);">' + escapeHtml(c.notes) + '</div>' +
     '</div>';
@@ -2697,7 +2937,7 @@ function renderCodenamesModal() {
 
 var APP_META = {
   ai: { badge: "AI", title: "180 AI — Project Helix", tag: "Symbolic Math · PokéAPI · Grounded Search", render: renderProtoAi },
-  critics: { badge: "CR", title: "180 Critics", tag: "18 Titles · Metascore (0–100) · User Score (0–10)", render: renderProtoCritics },
+  critics: { badge: "CR", title: "180 Critics", tag: "30 Titles · ★ 3D Zelda Dev's Picks · Metascore & User Score", render: renderProtoCritics },
   mail: { badge: "M", title: "180 Mail", tag: "PGP & AES-256 Zero-Access Email", render: renderProtoMail },
   drive: { badge: "DR", title: "180 Drive", tag: "Zero-Knowledge File Vault", render: renderProtoDrive },
   docs: { badge: "D", title: "180 Docs", tag: "Rich Document Editor · Send to Mail", render: renderProtoDocs },
@@ -2726,7 +2966,7 @@ function renderMinimizedDock() {
     if (!spec) return "";
     return '<div class="dock-pill">' +
       '<button type="button" class="dock-restore-btn" data-key="' + appKey + '" style="display:inline-flex;align-items:center;gap:6px;">' +
-        '<span style="color:#a78bfa;">[' + escapeHtml(spec.badge) + ']</span>' +
+        '<span style="color:var(--accent-sky);">[' + escapeHtml(spec.badge) + ']</span>' +
         '<span>' + escapeHtml(spec.title) + '</span>' +
       '</button>' +
       '<button type="button" class="dock-close-btn" data-key="' + appKey + '" style="color:var(--text-muted);font-size:14px;">&times;</button>' +
@@ -2871,6 +3111,8 @@ var codenamesBackdrop = document.getElementById("codenamesBackdrop");
 var closeCodenamesBtn = document.getElementById("closeCodenamesBtn");
 if (openCodenamesBtn && codenamesBackdrop) {
   openCodenamesBtn.onclick = function() {
+    var addPop = document.getElementById("addWidgetPopover");
+    if (addPop) addPop.hidden = true;
     renderCodenamesModal();
     codenamesBackdrop.hidden = false;
   };
@@ -2901,6 +3143,8 @@ if (launcherBtn && launcherMenu) {
 document.querySelectorAll("[data-proto]").forEach(function(el) {
   el.onclick = function() {
     if (launcherMenu) launcherMenu.hidden = true;
+    var menuBd = document.getElementById("menuDrawerBackdrop");
+    if (menuBd) menuBd.hidden = true;
     openPrototypeApp(el.getAttribute("data-proto"));
   };
 });
@@ -2992,6 +3236,8 @@ document.addEventListener("keydown", function(e) {
     closePrototypeApp();
     if (accountBackdrop) accountBackdrop.hidden = true;
     if (codenamesBackdrop) codenamesBackdrop.hidden = true;
+    var menuBd = document.getElementById("menuDrawerBackdrop");
+    if (menuBd) menuBd.hidden = true;
   }
 });
 
