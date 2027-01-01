@@ -3,444 +3,538 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>180 — Liquid Glass Search &amp; Workspace · 180 Digital, Co.</title>
+  <title>180 — 180 Suite · 180 Digital, Co.</title>
   <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#eef2f6" />
-  <link id="dynamicFaviconSvg" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ffffff'/%3E%3Ctext x='32' y='41' font-family='Inter,Arial,sans-serif' font-size='25' font-weight='800' fill='%230ea5e9' text-anchor='middle'%3E180%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0c0d0f" />
+  <link id="dynamicFaviconSvg" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b45309'/%3E%3Ctext x='32' y='40' font-family='monospace' font-weight='800' font-size='24' fill='%23fffbeb' text-anchor='middle'%3E180%3C/text%3E%3C/svg%3E" />
   <link id="dynamicFaviconPng" rel="icon" type="image/png" sizes="64x64" href="" />
+  <link id="dynamicTouchIcon" rel="apple-touch-icon" sizes="180x180" href="" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="theme-light">
-  <canvas id="weatherCanvas" aria-hidden="true"></canvas>
-  <div id="liquidCursorRing" class="liquid-cursor-ring" aria-hidden="true"><span></span></div>
-  <input type="file" id="importVaultInput" accept=".180,.json,application/json" hidden />
+<body class="theme-dark">
+  <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+  <input type="file" id="importWorkspaceInput" accept=".180,.json,application/json" hidden />
 
-  <div class="glass-desktop">
-    <!-- Top Bar (Exact Screenshot Layout: Dark ☰ Menu Left · Sign In / Sign Up Right) -->
-    <header class="glass-topbar">
-      <div class="topbar-left">
-        <button type="button" id="openMenuDrawerBtn" class="dark-menu-pill">☰ Menu</button>
-        <button type="button" id="openSpotlightBtn" class="glass-chip" title="Spotlight Search (⌘K)">
-          <span>Spotlight</span>
-          <kbd>⌘K</kbd>
-        </button>
-      </div>
-
-      <div class="topbar-right">
-        <div class="launcher-wrap">
-          <button type="button" id="appLauncherBtn" class="glass-chip icon-chip" title="All 16 Apps" aria-expanded="false">
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
-              <circle cx="3.5" cy="3.5" r="1.3" /><circle cx="8" cy="3.5" r="1.3" /><circle cx="12.5" cy="3.5" r="1.3" />
-              <circle cx="3.5" cy="8" r="1.3" /><circle cx="8" cy="8" r="1.3" /><circle cx="12.5" cy="8" r="1.3" />
-              <circle cx="3.5" cy="12.5" r="1.3" /><circle cx="8" cy="12.5" r="1.3" /><circle cx="12.5" cy="12.5" r="1.3" />
-            </svg>
-          </button>
-
-          <div id="appLauncherMenu" class="launcher-popover" hidden>
-            <div class="launcher-label">180 Digital Suite · All 16 Apps</div>
-            <div class="launcher-grid">
-              <button type="button" class="launcher-tile" data-proto="ai"><span class="tile-badge accent">AI</span><span>180 AI</span></button>
-              <a href="https://github.io" target="_blank" rel="noopener" class="launcher-tile"><span class="tile-badge">S</span><span>Search</span></a>
-              <a href="https://github.io" target="_blank" rel="noopener" class="launcher-tile"><span class="tile-badge">B</span><span>Browser</span></a>
-              <button type="button" class="launcher-tile" data-proto="critics"><span class="tile-badge">CR</span><span>Critics</span></button>
-              <button type="button" class="launcher-tile" data-proto="mail"><span class="tile-badge">M</span><span>Mail</span></button>
-              <button type="button" class="launcher-tile" data-proto="drive"><span class="tile-badge">DR</span><span>Drive</span></button>
-              <button type="button" class="launcher-tile" data-proto="docs"><span class="tile-badge">D</span><span>Docs</span></button>
-              <button type="button" class="launcher-tile" data-proto="sheets"><span class="tile-badge">SH</span><span>Sheets</span></button>
-              <button type="button" class="launcher-tile" data-proto="slides"><span class="tile-badge">SL</span><span>Slides</span></button>
-              <button type="button" class="launcher-tile" data-proto="calendar"><span class="tile-badge">CAL</span><span>Calendar</span></button>
-              <button type="button" class="launcher-tile" data-proto="pass"><span class="tile-badge">KEY</span><span>Pass</span></button>
-              <button type="button" class="launcher-tile" data-proto="maps"><span class="tile-badge">MAP</span><span>Maps</span></button>
-              <button type="button" class="launcher-tile" data-proto="translate"><span class="tile-badge">TR</span><span>Translate</span></button>
-              <button type="button" class="launcher-tile" data-proto="vids"><span class="tile-badge">V</span><span>Vids</span></button>
-              <button type="button" class="launcher-tile" data-proto="movies"><span class="tile-badge">MV</span><span>Movies</span></button>
-              <button type="button" class="launcher-tile" data-proto="vpn"><span class="tile-badge">VPN</span><span>VPN</span></button>
-            </div>
-          </div>
-        </div>
-
-        <button type="button" id="accountChipBtn" class="glass-auth-btn">
-          <span id="accountAvatarBadge" hidden>180</span>
-          <span id="accountChipLabel">Sign In</span>
-        </button>
-        <button type="button" id="signUpTopBtn" class="glass-auth-btn">Sign Up</button>
-      </div>
-    </header>
-
-    <!-- Main 3-Column Liquid Glass Stage (Left Clock Widget · Center Hero · Right Note Widget) -->
-    <main class="glass-workspace-grid">
-      <!-- Left Floating Liquid Glass Widget: Clock -->
-      <aside id="widgetClockCard" class="glass-widget-card">
-        <div class="widget-head">
-          <div class="widget-title-group">
-            <span class="widget-icon-blue">🕒</span>
-            <span>Clock</span>
-          </div>
-          <button type="button" class="widget-close-btn" data-close-widget="widgetClockCard" title="Close Widget">&times;</button>
-        </div>
-        <div id="bigWidgetClockTime" class="widget-big-time">10:30:00 AM</div>
-        <div id="bigWidgetClockDate" class="widget-date-sub">Thursday, December 31</div>
-        <div class="widget-foot-row">
-          <span id="greetingText" class="widget-greet-blue">Good morning</span>
-          <button type="button" id="toggleHourFormatBtn" class="widget-format-pill">12-hour</button>
-        </div>
-      </aside>
-
-      <!-- Center Liquid Glass Brand Tile + Search Bar + Music Pill -->
-      <section class="glass-center-column">
-        <!-- Mini Time Pill Above Logo -->
-        <div class="mini-time-row">
-          <span id="locationClockPill" class="mini-glass-pill">10:30 AM</span>
-        </div>
-
-        <!-- Single Cursor-Responsive Liquid Glass 180 Brand Tile -->
-        <a href="#top" id="brandHomeLink" class="liquid-brand-tile" title="180 Home">
-          <div class="liquid-specular"></div>
-          <span class="liquid-brand-text">180</span>
+  <div class="suite-frame">
+    <!-- Left 22-App Navigation Rail -->
+    <aside class="suite-sidebar" id="suiteSidebar">
+      <div class="sidebar-head">
+        <a href="#home" id="homeBrandBtn" class="brand-lockup">
+          <span class="brand-emblem">180</span>
+          <span>180</span>
         </a>
-
-        <!-- Compact Weather Pill Directly Below Brand Tile -->
-        <div class="mini-weather-row">
-          <span id="weatherStatusPill" class="mini-glass-pill">--°F</span>
-        </div>
-
-        <!-- Frosted Pill Search Bar with Solid Blue Search Button -->
-        <form id="hubSearchForm" class="glass-search-form">
-          <div class="glass-search-bar">
-            <input type="text" id="hubSearchInput" placeholder="Search with 180 or ask 180 AI..." autocomplete="off" autofocus />
-            <button type="button" id="askAiDirectBtn" class="search-ai-icon-btn" title="Ask 180 AI">AI</button>
-            <button type="submit" class="glass-search-submit">Search</button>
-          </div>
-        </form>
-
-        <!-- Music: Off Pill Directly Below Search Bar (Exact Screenshot Placement) -->
-        <div class="music-row-center">
-          <button type="button" id="musicTogglePill" class="music-glass-pill">
-            <span class="music-dot"></span>
-            <span id="musicPillLabel">Music: Off</span>
-          </button>
-        </div>
-
-        <!-- Clean Quick-Access App Chips -->
-        <div class="quick-apps-row">
-          <button type="button" class="mini-glass-pill app-link" data-proto="ai">180 AI</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="critics">Critics ★</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="mail">Mail</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="drive">Drive</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="docs">Docs</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="sheets">Sheets</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="slides">Slides</button>
-          <button type="button" class="mini-glass-pill app-link" data-proto="vpn">VPN</button>
-        </div>
-
-        <div id="syncStatusBanner" class="sync-subtle-text">180 Digital, Co. · Project Hailmary</div>
-
-        <!-- Search + AI Overview + Images Results -->
-        <section id="combinedResultsSection" class="results-stage" hidden></section>
-      </section>
-
-      <!-- Right Floating Liquid Glass Widget: Note -->
-      <aside id="widgetNoteCard" class="glass-widget-card">
-        <div class="widget-head">
-          <div class="widget-title-group">
-            <span class="widget-icon-blue">📄</span>
-            <span>Note</span>
-          </div>
-          <button type="button" class="widget-close-btn" data-close-widget="widgetNoteCard" title="Close Widget">&times;</button>
-        </div>
-        <textarea id="desktopQuickNote" class="widget-note-area" placeholder="Write something to remember..."></textarea>
-        <div class="widget-foot-row">
-          <span class="widget-saved-muted">Saved on this device</span>
-          <span class="widget-green-g">180</span>
-        </div>
-      </aside>
-    </main>
-
-    <!-- Bottom-Right Floating "+ Add widget" Pill (Exact Screenshot Match) -->
-    <div class="add-widget-wrap">
-      <div id="addWidgetPopover" class="widget-picker-popover" hidden>
-        <div class="launcher-label">Desktop Widgets</div>
-        <button type="button" class="spot-item" data-restore-widget="widgetClockCard">🕒 Clock Widget</button>
-        <button type="button" class="spot-item" data-restore-widget="widgetNoteCard">📄 Quick Note Widget</button>
-        <button type="button" id="openCodenamesBtn" class="spot-item">🚀 Project Hailmary Roadmap</button>
-      </div>
-      <button type="button" id="addWidgetFab" class="add-widget-fab">+ &nbsp;Add widget</button>
-    </div>
-  </div>
-
-  <!-- Slide-Out ☰ Menu Drawer -->
-  <div id="menuDrawerBackdrop" class="modal-backdrop" hidden>
-    <aside class="glass-drawer">
-      <div class="drawer-head">
-        <strong>☰ 180 Menu</strong>
-        <button type="button" id="closeMenuDrawerBtn" class="icon-btn">&times;</button>
+        <span class="blue-engine-pill">Blue Engine</span>
       </div>
 
-      <div class="drawer-block">
-        <h3>Appearance</h3>
-        <div class="drawer-row-between">
-          <span>Mode (Light / Dark)</span>
-          <button type="button" id="themeToggleBtn" class="btn-secondary">Switch Mode</button>
+      <div class="sidebar-tools">
+        <button type="button" id="openBlueEngineBtn" class="btn-city" style="flex:1;">Blue Engine AI</button>
+        <button type="button" data-jump-view="homeView" class="kbd-btn" title="All 22 Apps">22 Apps</button>
+      </div>
+
+      <div class="sidebar-scroll">
+        <div class="nav-group">
+          <div class="nav-label"><span>180 Suite</span></div>
+          <button type="button" class="nav-item active" data-view="homeView"><span>All Apps (22)</span><kbd>⌂</kbd></button>
+          <button type="button" class="nav-item" data-view="blueEngineView"><span>Blue Engine AI</span><span style="color:var(--city-blue);font-size:10px;font-weight:700;">AI</span></button>
+          <button type="button" class="nav-item" data-view="proxyView"><span>Proxy &amp; VPN</span><kbd>VPN</kbd></button>
+          <button type="button" class="nav-item" data-view="criticsView"><span>180 Critics</span><kbd>★</kbd></button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label"><span>Office &amp; Writing</span></div>
+          <button type="button" class="nav-item" data-view="docsView"><span>180 Docs</span></button>
+          <button type="button" class="nav-item" data-view="sheetsView"><span>180 Sheets</span></button>
+          <button type="button" class="nav-item" data-view="slidesView"><span>180 Slides</span></button>
+          <button type="button" class="nav-item" data-view="notesView"><span>Notes</span></button>
+          <button type="button" class="nav-item" data-view="markdownView"><span>Markdown Studio</span></button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label"><span>Productivity &amp; Utilities</span></div>
+          <button type="button" class="nav-item" data-view="tasksView"><span>Tasks</span></button>
+          <button type="button" class="nav-item" data-view="timerView"><span>Focus Timer</span></button>
+          <button type="button" class="nav-item" data-view="habitsView"><span>Habit Tracker</span></button>
+          <button type="button" class="nav-item" data-view="calendarView"><span>Calendar &amp; Events</span></button>
+          <button type="button" class="nav-item" data-view="calcView"><span>Calculator &amp; Tape</span></button>
+          <button type="button" class="nav-item" data-view="unitsView"><span>Unit Converter</span></button>
+          <button type="button" class="nav-item" data-view="weatherView"><span>Weather</span></button>
+          <button type="button" class="nav-item" data-view="currencyView"><span>Currency FX</span></button>
+          <button type="button" class="nav-item" data-view="passwordView"><span>Password Gen</span></button>
+          <button type="button" class="nav-item" data-view="colorView"><span>Color &amp; Palette</span></button>
+          <button type="button" class="nav-item" data-view="devView"><span>JSON &amp; Dev Tools</span></button>
+          <button type="button" class="nav-item" data-view="cryptoView"><span>Base64 / JWT / Regex</span></button>
+          <button type="button" class="nav-item" data-view="linksView"><span>Bookmarks</span></button>
         </div>
       </div>
 
-      <div class="drawer-block">
-        <h3>Account &amp; Workspace Vault</h3>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
-          <button type="button" id="drawerAccountBtn" class="btn-primary">Sign In / Out</button>
-          <button type="button" id="drawerBackupBtn" class="btn-secondary">Backup .180</button>
-        </div>
-      </div>
-
-      <div class="drawer-block">
-        <h3>All 16 Built-In Apps</h3>
-        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:6px;">
-          <button type="button" class="btn-secondary" data-proto="ai">180 AI</button>
-          <button type="button" class="btn-secondary" data-proto="critics">180 Critics ★</button>
-          <button type="button" class="btn-secondary" data-proto="mail">180 Mail</button>
-          <button type="button" class="btn-secondary" data-proto="drive">180 Drive</button>
-          <button type="button" class="btn-secondary" data-proto="docs">180 Docs</button>
-          <button type="button" class="btn-secondary" data-proto="sheets">180 Sheets</button>
-          <button type="button" class="btn-secondary" data-proto="slides">180 Slides</button>
-          <button type="button" class="btn-secondary" data-proto="calendar">180 Calendar</button>
-          <button type="button" class="btn-secondary" data-proto="pass">180 Pass</button>
-          <button type="button" class="btn-secondary" data-proto="maps">180 Maps</button>
-          <button type="button" class="btn-secondary" data-proto="translate">180 Translate</button>
-          <button type="button" class="btn-secondary" data-proto="vpn">180 VPN &amp; Proxy</button>
-        </div>
+      <div class="sidebar-foot">
+        <button type="button" id="themeToggleBtn" class="foot-btn">Switch Theme</button>
+        <button type="button" id="exportBackupBtn" class="foot-btn">Export .180 Backup</button>
+        <button type="button" id="importBackupBtn" class="foot-btn">
+          <span class="status-dot"></span>
+          <span>Restore .180 Backup</span>
+        </button>
       </div>
     </aside>
-  </div>
 
-  <!-- Floating Picture-in-Picture Minimized App Dock -->
-  <div id="minimizedAppDock" class="minimized-dock" hidden></div>
-
-  <!-- Unified 180 Account Sign-In / Vault Sync Modal -->
-  <div id="accountBackdrop" class="modal-backdrop" hidden>
-    <div class="spotlight-box" style="max-width:400px;padding:20px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:14px;border-bottom:1px solid var(--border-subtle);">
-        <h2 style="margin:0;font-size:15px;font-weight:700;">180 Account</h2>
-        <button type="button" id="closeAccountBtn" class="icon-btn">&times;</button>
-      </div>
-
-      <form id="accountSignInForm" style="display:flex;flex-direction:column;gap:11px;">
-        <p style="margin:0;font-size:12.5px;line-height:1.5;color:var(--text-secondary);">
-          Sign in to your local <strong>180 Account</strong> (<code>@180digital.co</code>) to automatically save all Docs, Sheets, Slides, Mail, Drive files, Passwords, and Critics ratings on this device.
-        </p>
-        <div style="display:flex;flex-direction:column;gap:4px;">
-          <label style="font-size:11.5px;font-weight:600;" for="accDisplayNameInp">Display Name</label>
-          <input type="text" id="accDisplayNameInp" placeholder="e.g. Sean" style="padding:8px 11px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-input);color:var(--text-primary);font-size:13.5px;" required />
+    <!-- Main Workspace -->
+    <main class="suite-main">
+      <form class="command-header" id="universalCommandForm">
+        <button type="button" id="mobileMenuBtn" class="icon-square mobile-only">☰</button>
+        <div class="command-input-wrap">
+          <input type="text" id="universalInput" placeholder="Ask Blue Engine AI, plot sin(x), compare entities, or jump to Docs, Sheets, Slides, Proxy..." autocomplete="off" />
         </div>
-        <div style="display:flex;flex-direction:column;gap:4px;">
-          <label style="font-size:11.5px;font-weight:600;" for="accHandleInp">180 Email Handle</label>
-          <div style="display:flex;align-items:center;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-input);overflow:hidden;">
-            <input type="text" id="accHandleInp" placeholder="sean" style="flex:1;padding:8px 11px;border:none;outline:none;background:transparent;color:var(--text-primary);font-size:13.5px;" required />
-            <span style="padding:0 10px;font-size:12px;color:var(--text-muted);">@180digital.co</span>
-          </div>
-        </div>
-        <button type="submit" class="btn-primary" style="height:36px;width:100%;">Sign In &amp; Enable Local Sync</button>
+        <span id="clockPill" class="meta-clock">New York, NY · 5:41 PM</span>
+        <button type="submit" class="btn-city">Ask Blue Engine</button>
       </form>
 
-      <div id="accountSignedInView" hidden style="display:flex;flex-direction:column;gap:12px;">
-        <div style="padding:12px;border-radius:12px;background:var(--surface-row);border:1px solid var(--accent-sky);">
-          <div style="font-size:15px;font-weight:700;" id="accActiveName">Sean</div>
-          <div style="font-size:12px;color:var(--accent-sky);font-weight:600;margin-top:2px;" id="accActiveEmail">sean@180digital.co</div>
-          <div style="font-size:11.5px;color:var(--text-secondary);margin-top:6px;">● Auto-saving all 16 apps locally</div>
-        </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-          <button type="button" id="exportVaultBtn" class="btn-primary" style="height:34px;">Backup .180</button>
-          <button type="button" id="importVaultBtn" class="btn-secondary" style="height:34px;">Restore .180</button>
-        </div>
-        <button type="button" id="accountSignOutBtn" class="btn-secondary" style="height:32px;width:100%;color:#ef4444;">Sign Out</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Codenames & Launch Roadmap Modal -->
-  <div id="codenamesBackdrop" class="modal-backdrop" hidden>
-    <div class="spotlight-box" style="max-width:520px;padding:18px;">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--border-subtle);">
-        <h2 style="margin:0;font-size:15px;font-weight:700;">180 Project Codenames &amp; Roadmap</h2>
-        <button type="button" id="closeCodenamesBtn" class="icon-btn">&times;</button>
-      </div>
-      <div id="codenamesList" style="display:flex;flex-direction:column;gap:8px;max-height:380px;overflow-y:auto;"></div>
-    </div>
-  </div>
-
-  <!-- Spotlight Search Modal (⌘K) -->
-  <div id="spotlightBackdrop" class="modal-backdrop" hidden>
-    <div class="spotlight-box">
-      <div class="spotlight-input-row">
-        <input type="text" id="spotlightInput" placeholder="Search apps, 180 Critics, files, emails, or ask 180 AI..." autocomplete="off" />
-        <kbd>ESC</kbd>
-      </div>
-      <div id="spotlightResults" class="spotlight-results"></div>
-    </div>
-  </div>
-
-  <!-- Flagship App Workspace Modal -->
-  <div id="protoModalBackdrop" class="modal-backdrop" hidden>
-    <div id="protoWindow" class="proto-window">
-      <div class="proto-window-head">
-        <div class="proto-head-left">
-          <span class="tile-badge accent" id="protoWinBadge" style="width:24px;height:24px;">AI</span>
-          <h2 id="protoWinHeading">180 App</h2>
-          <span id="protoWinSubtag" class="pill-proto">100% Free · Encrypted</span>
-        </div>
-        <div class="proto-head-actions">
-          <button type="button" id="toggleAppCopilotBtn" class="btn-secondary" style="height:28px;font-size:12px;">Ask 180 AI</button>
-          <button type="button" id="minimizeAppBtn" class="btn-secondary" style="height:28px;font-size:12px;">— Dock</button>
-          <button type="button" id="toggleAppFullscreenBtn" class="btn-secondary" style="height:28px;font-size:12px;">⛶ Fullscreen</button>
-          <button type="button" id="closeProtoModalBtn" class="icon-btn" title="Close (Esc)">&times;</button>
-        </div>
-      </div>
-
-      <div class="proto-workspace-split">
-        <div id="protoWinBody" class="proto-window-body"></div>
-
-        <aside id="appCopilotDrawer" class="app-copilot-drawer" hidden>
-          <div class="copilot-head">
-            <span>Ask 180 AI · Context-Aware</span>
-            <button type="button" id="closeAppCopilotBtn" class="text-btn">&times;</button>
+      <div class="suite-body">
+        <!-- HOME: ALL 22 APPS IN 180 SUITE -->
+        <section id="homeView" class="view-panel active">
+          <div class="home-header">
+            <h1 class="home-title">180</h1>
+            <span class="home-sub">180 Suite · 22 zero-tracking apps · Powered by <strong>Blue Engine</strong></span>
           </div>
-          <div id="copilotQuickPrompts" class="copilot-chips"></div>
-          <div id="copilotFeed" class="copilot-feed"></div>
-          <form id="copilotForm" class="copilot-form">
-            <input type="text" id="copilotInput" placeholder="Ask 180 AI about this workspace..." autocomplete="off" />
-            <button type="submit" class="btn-primary" style="height:30px;">Ask</button>
-          </form>
-        </aside>
+
+          <div class="apps-grid">
+            <button type="button" class="app-tile" data-jump-view="blueEngineView">
+              <span class="app-badge city-badge">BE</span>
+              <span class="app-name">Blue Engine AI</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="proxyView">
+              <span class="app-badge city-badge">VPN</span>
+              <span class="app-name">Proxy &amp; VPN</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="docsView">
+              <span class="app-badge gold-badge">DOC</span>
+              <span class="app-name">180 Docs</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="sheetsView">
+              <span class="app-badge gold-badge">XLS</span>
+              <span class="app-name">180 Sheets</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="slidesView">
+              <span class="app-badge gold-badge">PPT</span>
+              <span class="app-name">180 Slides</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="criticsView">
+              <span class="app-badge gold-badge">★</span>
+              <span class="app-name">180 Critics</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="notesView">
+              <span class="app-badge">NT</span>
+              <span class="app-name">Notes</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="markdownView">
+              <span class="app-badge">MD</span>
+              <span class="app-name">Markdown</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="tasksView">
+              <span class="app-badge">✓</span>
+              <span class="app-name">Tasks</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="timerView">
+              <span class="app-badge">25m</span>
+              <span class="app-name">Focus Timer</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="habitsView">
+              <span class="app-badge">HB</span>
+              <span class="app-name">Habit Tracker</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="calendarView">
+              <span class="app-badge">31</span>
+              <span class="app-name">Calendar</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="calcView">
+              <span class="app-badge">=</span>
+              <span class="app-name">Calculator</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="unitsView">
+              <span class="app-badge">⇄</span>
+              <span class="app-name">Unit Converter</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="weatherView">
+              <span class="app-badge">°F</span>
+              <span class="app-name">Weather</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="currencyView">
+              <span class="app-badge">FX</span>
+              <span class="app-name">Currency FX</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="passwordView">
+              <span class="app-badge">***</span>
+              <span class="app-name">Password Gen</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="colorView">
+              <span class="app-badge">#</span>
+              <span class="app-name">Color &amp; Palette</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="devView">
+              <span class="app-badge">{ }</span>
+              <span class="app-name">JSON Tools</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="cryptoView">
+              <span class="app-badge">JWT</span>
+              <span class="app-name">Encoder / Regex</span>
+            </button>
+            <button type="button" class="app-tile" data-jump-view="linksView">
+              <span class="app-badge">↗</span>
+              <span class="app-name">Bookmarks</span>
+            </button>
+            <button type="button" class="app-tile" data-ai-prompt="plot sin(x), cos(x), 0.2x^2">
+              <span class="app-badge city-badge">ƒ(x)</span>
+              <span class="app-name">2D Plotter</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- APP 1: BLUE ENGINE AI -->
+        <section id="blueEngineView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--city-blue);font-weight:700;">BLUE ENGINE · FULL HYBRID CORE</div>
+                <h2 style="margin:2px 0 0;font-size:17px;">Blue Engine AI</h2>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <button type="button" id="clearBlueChatBtn" class="chip-btn">Clear</button>
+                <button type="button" id="blueKeyBtn" class="chip-btn">API Key</button>
+              </div>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="chip-btn" data-ai-prompt="plot sin(x), cos(x), 0.2x^2">Plot sin(x), cos(x)</button>
+              <button type="button" class="chip-btn" data-ai-prompt="Compare Manchester City vs Real Madrid">Man City vs Real Madrid</button>
+              <button type="button" class="chip-btn" data-ai-prompt="/quiz Marvel">Quiz: Marvel</button>
+              <button type="button" class="chip-btn" data-ai-prompt="derivative of 3x^3 - 4x + 5">Calculus Proof</button>
+              <button type="button" class="chip-btn" data-ai-prompt="Write an interactive HTML/CSS counter app">Code Sandbox</button>
+              <button type="button" class="chip-btn" data-ai-prompt="/book Project Hail Mary">Books</button>
+              <button type="button" class="chip-btn" data-ai-prompt="/paper quantum computing">arXiv Papers</button>
+            </div>
+            <div id="blueFeed" class="blue-feed"></div>
+            <form id="blueChatForm" style="display:flex;gap:8px;">
+              <input type="text" id="blueChatInput" class="input" placeholder="Ask Blue Engine anything (math, plots, comparisons, /quiz, /book, /paper, JSON, JWT)..." />
+              <button type="submit" class="btn-city">Run</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- APP 2: PROXY & VPN -->
+        <section id="proxyView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--city-blue);font-weight:700;">PRIVACY RELAY &amp; SANDBOX BROWSER</div>
+                <h2 style="margin:2px 0 0;font-size:17px;">180 Proxy &amp; VPN</h2>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <select id="vpnNodeSelect" class="input" style="width:auto;padding:5px 9px;">
+                  <option value="Manchester, UK (Low Latency)">Node: Manchester, UK</option>
+                  <option value="New York, US (East)">Node: New York, US</option>
+                  <option value="Zurich, CH (Privacy)">Node: Zurich, CH</option>
+                  <option value="Tokyo, JP (Asia)">Node: Tokyo, JP</option>
+                </select>
+                <button type="button" id="vpnPingBtn" class="kbd-btn">Ping Node</button>
+                <button type="button" id="vpnToggleBtn" class="btn-city">Connect VPN</button>
+              </div>
+            </div>
+            <div id="vpnStatusBar" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--text-secondary);">Status: Disconnected · Direct Local Routing</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="chip-btn proxy-quick-btn" data-url="https://wikipedia.org.">Wikipedia (Man City)</button>
+              <button type="button" class="chip-btn proxy-quick-btn" data-url="https://wikipedia.org">Wikipedia (Kintsugi)</button>
+              <button type="button" class="chip-btn proxy-quick-btn" data-url="https://duckduckgo.com">DuckDuckGo Lite</button>
+            </div>
+            <form id="proxyForm" style="display:flex;gap:8px;">
+              <input type="text" id="proxyUrlInput" class="input" placeholder="Enter URL or topic (e.g. https://wikipedia.org or Astrophysics)..." />
+              <button type="submit" class="btn-gold">Browse via Relay</button>
+            </form>
+            <iframe id="proxyViewerFrame" class="proxy-frame" sandbox="allow-scripts allow-forms allow-same-origin" src="about:blank"></iframe>
+          </div>
+        </section>
+
+        <!-- APP 3: 180 DOCS -->
+        <section id="docsView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <input type="text" id="docTitleInput" class="input" style="max-width:240px;font-weight:700;" value="Untitled Document" />
+              <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
+                <button type="button" class="chip-btn doc-fmt-btn" data-cmd="bold"><strong>B</strong></button>
+                <button type="button" class="chip-btn doc-fmt-btn" data-cmd="italic"><em>I</em></button>
+                <button type="button" class="chip-btn doc-fmt-btn" data-cmd="underline"><u>U</u></button>
+                <button type="button" class="chip-btn doc-fmt-btn" data-cmd="insertUnorderedList">• List</button>
+                <button type="button" class="chip-btn doc-fmt-btn" data-cmd="justifyCenter">Center</button>
+                <button type="button" id="docAskBlueBtn" class="btn-city">Summarize AI</button>
+                <button type="button" id="docExportTxtBtn" class="kbd-btn">.txt</button>
+                <button type="button" id="docExportBtn" class="btn-gold">.html</button>
+              </div>
+            </div>
+            <div id="docsEditorArea" class="docs-editor" contenteditable="true">Start typing your document here...</div>
+            <div id="docWordCountBar" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-muted);">0 words · 0 characters</div>
+          </div>
+        </section>
+
+        <!-- APP 4: 180 SHEETS -->
+        <section id="sheetsView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <div>
+                <h2 style="margin:0;font-size:17px;">180 Sheets</h2>
+                <div style="font-size:11.5px;color:var(--text-muted);">Formulas: <code>=SUM(B2:B3)</code>, <code>=AVERAGE(...)</code>, <code>=MIN(...)</code>, <code>=MAX(...)</code>, <code>=A1+B1</code></div>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <button type="button" id="sheetsClearBtn" class="kbd-btn">Clear</button>
+                <button type="button" id="sheetsRecalcBtn" class="btn-city">Evaluate</button>
+                <button type="button" id="sheetsExportCsvBtn" class="btn-gold">Export .csv</button>
+              </div>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="sheets-table" id="sheetsGridTable"></table>
+            </div>
+          </div>
+        </section>
+
+        <!-- APP 5: 180 SLIDES -->
+        <section id="slidesView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <h2 style="margin:0;font-size:17px;">180 Slides</h2>
+              <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <span id="slideCounterLabel" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--kintsugi-seam-bright);">Slide 1 / 1</span>
+                <button type="button" id="prevSlideBtn" class="kbd-btn">◀</button>
+                <button type="button" id="nextSlideBtn" class="kbd-btn">▶</button>
+                <button type="button" id="delSlideBtn" class="kbd-btn">Delete</button>
+                <button type="button" id="presentSlideBtn" class="btn-city">Present</button>
+                <button type="button" id="addSlideBtn" class="btn-gold">+ Slide</button>
+              </div>
+            </div>
+            <div class="slide-stage" id="slideStageBox">
+              <input type="text" id="slideTitleInput" class="input" style="font-size:18px;font-weight:800;" placeholder="Slide Title" />
+              <textarea id="slideBodyInput" class="input" rows="5" placeholder="Slide bullet points or key message..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- APP 6: 180 CRITICS -->
+        <section id="criticsView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+              <h2 style="margin:0;font-size:17px;">180 Critics · 30 Titles &amp; Dev's Picks</h2>
+              <input type="text" id="criticsSearchInput" class="input" style="max-width:230px;" placeholder="Filter games or Dev's Picks..." />
+            </div>
+            <div id="criticsGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;"></div>
+          </div>
+        </section>
+
+        <!-- APP 7: NOTES -->
+        <section id="notesView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h2 style="margin:0;font-size:17px;">Notes</h2>
+              <button type="button" id="summarizeNotesWithBlueBtn" class="btn-city">Summarize with Blue Engine</button>
+            </div>
+            <textarea id="notesArea" class="input" rows="11" placeholder="Write notes (auto-saved locally)..."></textarea>
+          </div>
+        </section>
+
+        <!-- APP 8: MARKDOWN STUDIO -->
+        <section id="markdownView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Markdown Studio</h2>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <textarea id="mdSourceInput" class="input" rows="10" placeholder="# Heading&#10;Write **Markdown** here..."></textarea>
+              <div id="mdPreviewBox" style="padding:10px 12px;border-radius:7px;background:var(--surface-input);border:1px solid var(--kintsugi-seam);font-size:13px;line-height:1.6;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- APP 9: TASKS -->
+        <section id="tasksView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Tasks</h2>
+            <form id="taskForm" style="display:flex;gap:8px;">
+              <input type="text" id="taskInput" class="input" placeholder="Add a task..." />
+              <button type="submit" class="btn-gold">Add</button>
+            </form>
+            <div id="taskList" style="display:flex;flex-direction:column;gap:6px;"></div>
+          </div>
+        </section>
+
+        <!-- APP 10: FOCUS TIMER -->
+        <section id="timerView" class="view-panel">
+          <div class="module-card" style="align-items:center;text-align:center;">
+            <h2 style="margin:0;font-size:17px;">Focus Timer (Pomodoro &amp; Break Presets)</h2>
+            <div id="pomodoroDisplay" style="font-family:'JetBrains Mono',monospace;font-size:40px;font-weight:800;color:var(--kintsugi-seam-bright);">25:00</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+              <button type="button" id="pomodoroStartBtn" class="btn-gold">Start</button>
+              <button type="button" id="pomodoroResetBtn" class="kbd-btn">Reset 25m</button>
+              <button type="button" id="pomodoroBreakBtn" class="kbd-btn">5m Break</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- APP 11: HABIT TRACKER -->
+        <section id="habitsView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Habit Tracker</h2>
+            <form id="habitForm" style="display:flex;gap:8px;">
+              <input type="text" id="habitInput" class="input" placeholder="e.g. Code 30 mins, Read 20 pages..." />
+              <button type="submit" class="btn-gold">Add</button>
+            </form>
+            <div id="habitList" style="display:flex;flex-direction:column;gap:6px;"></div>
+          </div>
+        </section>
+
+        <!-- APP 12: CALENDAR -->
+        <section id="calendarView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Calendar &amp; Milestones</h2>
+            <div id="calendarSummary" style="font-size:13.5px;color:var(--text-secondary);"></div>
+          </div>
+        </section>
+
+        <!-- APP 13: CALCULATOR & TAPE -->
+        <section id="calcView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Scientific Calculator &amp; History Tape</h2>
+            <form id="calcForm" style="display:flex;gap:8px;">
+              <input type="text" id="calcInput" class="input" placeholder="e.g. (180 * 5) + sqrt(144) or 10C3" />
+              <button type="submit" class="btn-gold">Calculate</button>
+            </form>
+            <div id="calcResult" style="font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:700;color:var(--kintsugi-seam-bright);">Ready</div>
+            <div id="calcTapeList" style="display:flex;flex-direction:column;gap:4px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-secondary);"></div>
+          </div>
+        </section>
+
+        <!-- APP 14: UNIT CONVERTER -->
+        <section id="unitsView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Unit Converter</h2>
+            <form id="unitForm" style="display:flex;gap:8px;">
+              <input type="text" id="unitInput" class="input" placeholder="e.g. 72 F to C, 100 km/h to mph, 80 kg to lbs" />
+              <button type="submit" class="btn-gold">Convert</button>
+            </form>
+            <div id="unitResult" style="font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:700;color:var(--kintsugi-seam-bright);">Ready</div>
+          </div>
+        </section>
+
+        <!-- APP 15: WEATHER -->
+        <section id="weatherView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Weather</h2>
+            <form id="weatherForm" style="display:flex;gap:8px;">
+              <input type="text" id="weatherCityInput" class="input" placeholder="City (e.g. Bayside, Manchester, Tokyo)..." />
+              <button type="submit" class="btn-city">Check</button>
+            </form>
+            <div id="weatherResult" style="font-size:13.5px;color:var(--text-secondary);">Enter a city to check live conditions.</div>
+          </div>
+        </section>
+
+        <!-- APP 16: CURRENCY FX -->
+        <section id="currencyView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Currency FX</h2>
+            <form id="fxForm" style="display:flex;gap:8px;">
+              <input type="text" id="fxInput" class="input" placeholder="e.g. 150 USD to GBP or 100 EUR to JPY" />
+              <button type="submit" class="btn-city">Convert</button>
+            </form>
+            <div id="fxResult" style="font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:700;color:var(--city-blue);">Ready</div>
+          </div>
+        </section>
+
+        <!-- APP 17: PASSWORD GENERATOR -->
+        <section id="passwordView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h2 style="margin:0;font-size:17px;">Password Generator</h2>
+              <span id="passLengthLabel" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--kintsugi-seam-bright);">Length: 20</span>
+            </div>
+            <input type="range" id="passLengthSlider" min="10" max="40" value="20" />
+            <div style="display:flex;gap:8px;align-items:center;">
+              <input type="text" id="passOutput" class="input" readonly />
+              <button type="button" id="genPassBtn" class="btn-gold">Generate</button>
+              <button type="button" id="copyPassBtn" class="kbd-btn">Copy</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- APP 18: COLOR & PALETTE PICKER -->
+        <section id="colorView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Color &amp; Tint Generator</h2>
+            <div style="display:flex;gap:12px;align-items:center;">
+              <input type="color" id="colorWheelInput" value="#6cabdd" style="width:48px;height:36px;border:none;background:none;cursor:pointer;" />
+              <div id="colorReadout" style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;">#6CABDD · rgb(108, 171, 221)</div>
+            </div>
+            <div id="colorShadesRow" style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;"></div>
+          </div>
+        </section>
+
+        <!-- APP 19: JSON & DEV TOOLS -->
+        <section id="devView" class="view-panel">
+          <div class="module-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+              <h2 style="margin:0;font-size:17px;">JSON Formatter &amp; Minifier</h2>
+              <div style="display:flex;gap:6px;">
+                <button type="button" id="minifyJsonBtn" class="kbd-btn">Minify</button>
+                <button type="button" id="formatJsonBtn" class="btn-gold">Format JSON</button>
+              </div>
+            </div>
+            <textarea id="devInput" class="input" rows="8" placeholder="Paste JSON here..."></textarea>
+          </div>
+        </section>
+
+        <!-- APP 20: ENCODER / JWT / REGEX STUDIO -->
+        <section id="cryptoView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Base64, JWT &amp; Regex Studio</h2>
+            <textarea id="cryptoInput" class="input" rows="4" placeholder="Paste text to Base64 encode/decode, or paste a JWT token..."></textarea>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" id="b64EncBtn" class="btn-gold">Base64 Encode</button>
+              <button type="button" id="b64DecBtn" class="kbd-btn">Base64 Decode</button>
+              <button type="button" id="jwtDecBtn" class="btn-city">Decode JWT</button>
+            </div>
+            <pre id="cryptoOutput" style="margin:0;padding:10px;border-radius:7px;background:var(--surface-input);border:1px solid var(--kintsugi-seam);font-family:'JetBrains Mono',monospace;font-size:12px;overflow-x:auto;">Ready</pre>
+          </div>
+        </section>
+
+        <!-- APP 21: BOOKMARKS -->
+        <section id="linksView" class="view-panel">
+          <div class="module-card">
+            <h2 style="margin:0;font-size:17px;">Quick Bookmarks</h2>
+            <form id="bookmarkForm" style="display:flex;gap:8px;flex-wrap:wrap;">
+              <input type="text" id="bmTitleInput" class="input" style="flex:1;min-width:140px;" placeholder="Title" />
+              <input type="url" id="bmUrlInput" class="input" style="flex:2;min-width:180px;" placeholder="https://..." />
+              <button type="submit" class="btn-gold">Save</button>
+            </form>
+            <div id="bookmarkList" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="suite-footer">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="status-dot"></span>
+          <span>180 Suite · 22 Apps · <strong>Blue Engine</strong></span>
+        </div>
+        <div>180 Digital, Co.</div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- BYOK Modal -->
+  <div class="modal-backdrop" id="byokModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>Blue Engine · Optional API Key</h2>
+        <button type="button" id="closeByokBtn" class="kbd-btn"><kbd>ESC</kbd></button>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0;font-size:12px;color:var(--text-secondary);">Stored strictly in <code>sessionStorage</code>. Supports OpenAI (<code>sk-</code>), Gemini (<code>AIza</code>), and Groq (<code>gsk_</code>).</p>
+        <input type="password" id="byokKeyInput" class="input" placeholder="sk-... / AIza... / gsk_..." />
+        <button type="button" id="saveByokBtn" class="btn-city" style="width:100%;">Save Key</button>
       </div>
     </div>
   </div>
 
-  <script>
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js").catch(function() {});
-    }
-  </script>
   <script src="script.js"></script>
-  <script>
-    (function() {
-      /* 1. Cursor-Responsive Liquid Glass Tilt & Specular Highlight on the Single 180 Brand Tile */
-      var brandTile = document.getElementById("brandHomeLink");
-      var specEl = brandTile ? brandTile.querySelector(".liquid-specular") : null;
-      var cursorRing = document.getElementById("liquidCursorRing");
-
-      document.addEventListener("mousemove", function(e) {
-        if (cursorRing) {
-          cursorRing.style.left = e.clientX + "px";
-          cursorRing.style.top = e.clientY + "px";
-        }
-        if (brandTile && specEl) {
-          var rect = brandTile.getBoundingClientRect();
-          var cx = rect.left + rect.width / 2;
-          var cy = rect.top + rect.height / 2;
-          var dx = (e.clientX - cx) / 28;
-          var dy = (e.clientY - cy) / 28;
-          var clampX = Math.max(-9, Math.min(9, dx));
-          var clampY = Math.max(-9, Math.min(9, dy));
-          brandTile.style.transform = "perspective(700px) rotateX(" + (-clampY) + "deg) rotateY(" + clampX + "deg)";
-          var relX = ((e.clientX - rect.left) / rect.width) * 100;
-          var relY = ((e.clientY - rect.top) / rect.height) * 100;
-          specEl.style.background = "radial-gradient(circle at " + relX + "% " + relY + "%, rgba(255,255,255,0.85) 0%, rgba(14,165,233,0.12) 45%, transparent 72%)";
-        }
-      });
-
-      /* 2. Live Clock Widget (12-hour / 24-hour Toggle) */
-      var use24Hour = false;
-      var fmtBtn = document.getElementById("toggleHourFormatBtn");
-      var bigTimeEl = document.getElementById("bigWidgetClockTime");
-      var bigDateEl = document.getElementById("bigWidgetClockDate");
-      if (fmtBtn) {
-        fmtBtn.onclick = function() {
-          use24Hour = !use24Hour;
-          fmtBtn.textContent = use24Hour ? "24-hour" : "12-hour";
-          tickWidgetClock();
-        };
-      }
-      function tickWidgetClock() {
-        var now = new Date();
-        if (bigTimeEl) {
-          bigTimeEl.textContent = now.toLocaleTimeString([], {
-            hour: "numeric",
-            minute: "2-digit",
-            second: "2-digit",
-            hour12: !use24Hour
-          });
-        }
-        if (bigDateEl) {
-          bigDateEl.textContent = now.toLocaleDateString([], {
-            weekday: "long",
-            month: "long",
-            day: "numeric"
-          });
-        }
-      }
-      tickWidgetClock();
-      setInterval(tickWidgetClock, 1000);
-
-      /* 3. Persistent Desktop Quick Note Widget */
-      var noteArea = document.getElementById("desktopQuickNote");
-      if (noteArea) {
-        try {
-          noteArea.value = localStorage.getItem("180_liquid_desktop_note") || "";
-        } catch (e) {}
-        noteArea.addEventListener("input", function() {
-          try { localStorage.setItem("180_liquid_desktop_note", noteArea.value); } catch (e) {}
-        });
-      }
-
-      /* 4. Widget Close & "+ Add widget" Restore Popover */
-      document.querySelectorAll("[data-close-widget]").forEach(function(btn) {
-        btn.onclick = function() {
-          var target = document.getElementById(btn.getAttribute("data-close-widget"));
-          if (target) target.hidden = true;
-        };
-      });
-      var addFab = document.getElementById("addWidgetFab");
-      var addPop = document.getElementById("addWidgetPopover");
-      if (addFab && addPop) {
-        addFab.onclick = function(e) {
-          e.stopPropagation();
-          addPop.hidden = !addPop.hidden;
-        };
-        document.addEventListener("click", function(e) {
-          if (!addPop.contains(e.target) && e.target !== addFab) addPop.hidden = true;
-        });
-      }
-      document.querySelectorAll("[data-restore-widget]").forEach(function(btn) {
-        btn.onclick = function() {
-          var target = document.getElementById(btn.getAttribute("data-restore-widget"));
-          if (target) target.hidden = false;
-          if (addPop) addPop.hidden = true;
-        };
-      });
-
-      /* 5. Menu Drawer & Sign Up Trigger */
-      var menuBtn = document.getElementById("openMenuDrawerBtn");
-      var menuBd = document.getElementById("menuDrawerBackdrop");
-      var closeMenuBtn = document.getElementById("closeMenuDrawerBtn");
-      if (menuBtn && menuBd) menuBtn.onclick = function() { menuBd.hidden = false; };
-      if (closeMenuBtn && menuBd) closeMenuBtn.onclick = function() { menuBd.hidden = true; };
-      if (menuBd) menuBd.onclick = function(e) { if (e.target === menuBd) menuBd.hidden = true; };
-
-      var signUpBtn = document.getElementById("signUpTopBtn");
-      if (signUpBtn) signUpBtn.onclick = function() {
-        if (typeof openAccountModal === "function") openAccountModal();
-      };
-
-      var dAccBtn = document.getElementById("drawerAccountBtn");
-      if (dAccBtn) dAccBtn.onclick = function() {
-        if (menuBd) menuBd.hidden = true;
-        if (typeof openAccountModal === "function") openAccountModal();
-      };
-
-      var dBakBtn = document.getElementById("drawerBackupBtn");
-      if (dBakBtn) dBakBtn.onclick = function() {
-        if (typeof exportDot180Backup === "function") exportDot180Backup();
-      };
-    })();
-  </script>
 </body>
 </html>
